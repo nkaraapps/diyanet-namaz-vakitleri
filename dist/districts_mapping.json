@@ -1,0 +1,5282 @@
+{
+  "kuzey-kibris_baf": {
+    "district_id": "17914",
+    "sehir": "KUZEY KIBRIS",
+    "ilce": "BAF",
+    "file_name": "tr-kuzey-kibris-baf-2026.json"
+  },
+  "kuzey-kibris_dipkarpaz": {
+    "district_id": "15156",
+    "sehir": "KUZEY KIBRIS",
+    "ilce": "DIPKARPAZ",
+    "file_name": "tr-kuzey-kibris-dipkarpaz-2026.json"
+  },
+  "kuzey-kibris_gazi-magosa": {
+    "district_id": "15160",
+    "sehir": "KUZEY KIBRIS",
+    "ilce": "GAZI MAGOSA",
+    "file_name": "tr-kuzey-kibris-gazi-magosa-2026.json"
+  },
+  "kuzey-kibris_girne": {
+    "district_id": "15159",
+    "sehir": "KUZEY KIBRIS",
+    "ilce": "GIRNE",
+    "file_name": "tr-kuzey-kibris-girne-2026.json"
+  },
+  "kuzey-kibris_guzelyurt": {
+    "district_id": "15155",
+    "sehir": "KUZEY KIBRIS",
+    "ilce": "GUZELYURT",
+    "file_name": "tr-kuzey-kibris-guzelyurt-2026.json"
+  },
+  "kuzey-kibris_iskele": {
+    "district_id": "15154",
+    "sehir": "KUZEY KIBRIS",
+    "ilce": "ISKELE",
+    "file_name": "tr-kuzey-kibris-iskele-2026.json"
+  },
+  "kuzey-kibris_larnaka": {
+    "district_id": "15157",
+    "sehir": "KUZEY KIBRIS",
+    "ilce": "LARNAKA",
+    "file_name": "tr-kuzey-kibris-larnaka-2026.json"
+  },
+  "kuzey-kibris_lefke": {
+    "district_id": "15153",
+    "sehir": "KUZEY KIBRIS",
+    "ilce": "LEFKE",
+    "file_name": "tr-kuzey-kibris-lefke-2026.json"
+  },
+  "kuzey-kibris_lefkosa": {
+    "district_id": "15158",
+    "sehir": "KUZEY KIBRIS",
+    "ilce": "LEFKOSA",
+    "file_name": "tr-kuzey-kibris-lefkosa-2026.json"
+  },
+  "kuzey-kibris_lemesos": {
+    "district_id": "17913",
+    "sehir": "KUZEY KIBRIS",
+    "ilce": "LEMESOS",
+    "file_name": "tr-kuzey-kibris-lemesos-2026.json"
+  },
+  "kuzey-kibris_pile": {
+    "district_id": "17867",
+    "sehir": "KUZEY KIBRIS",
+    "ilce": "PILE",
+    "file_name": "tr-kuzey-kibris-pile-2026.json"
+  },
+  "adana_adana": {
+    "district_id": "9146",
+    "sehir": "ADANA",
+    "ilce": "ADANA",
+    "file_name": "tr-adana-adana-2026.json"
+  },
+  "adana_aladag": {
+    "district_id": "9147",
+    "sehir": "ADANA",
+    "ilce": "ALADAĞ",
+    "file_name": "tr-adana-aladag-2026.json"
+  },
+  "adana_ceyhan": {
+    "district_id": "9148",
+    "sehir": "ADANA",
+    "ilce": "CEYHAN",
+    "file_name": "tr-adana-ceyhan-2026.json"
+  },
+  "adana_feke": {
+    "district_id": "9149",
+    "sehir": "ADANA",
+    "ilce": "FEKE",
+    "file_name": "tr-adana-feke-2026.json"
+  },
+  "adana_imamoglu": {
+    "district_id": "9150",
+    "sehir": "ADANA",
+    "ilce": "İMAMOĞLU",
+    "file_name": "tr-adana-imamoglu-2026.json"
+  },
+  "adana_karaisali": {
+    "district_id": "9151",
+    "sehir": "ADANA",
+    "ilce": "KARAISALI",
+    "file_name": "tr-adana-karaisali-2026.json"
+  },
+  "adana_karatas": {
+    "district_id": "9152",
+    "sehir": "ADANA",
+    "ilce": "KARATAŞ",
+    "file_name": "tr-adana-karatas-2026.json"
+  },
+  "adana_kozan": {
+    "district_id": "9153",
+    "sehir": "ADANA",
+    "ilce": "KOZAN",
+    "file_name": "tr-adana-kozan-2026.json"
+  },
+  "adana_pozanti": {
+    "district_id": "9154",
+    "sehir": "ADANA",
+    "ilce": "POZANTI",
+    "file_name": "tr-adana-pozanti-2026.json"
+  },
+  "adana_saimbeyli": {
+    "district_id": "9155",
+    "sehir": "ADANA",
+    "ilce": "SAİMBEYLİ",
+    "file_name": "tr-adana-saimbeyli-2026.json"
+  },
+  "adana_tufanbeyli": {
+    "district_id": "9156",
+    "sehir": "ADANA",
+    "ilce": "TUFANBEYLİ",
+    "file_name": "tr-adana-tufanbeyli-2026.json"
+  },
+  "adana_yumurtalik": {
+    "district_id": "9157",
+    "sehir": "ADANA",
+    "ilce": "YUMURTALIK",
+    "file_name": "tr-adana-yumurtalik-2026.json"
+  },
+  "adiyaman_adiyaman": {
+    "district_id": "9158",
+    "sehir": "ADIYAMAN",
+    "ilce": "ADIYAMAN",
+    "file_name": "tr-adiyaman-adiyaman-2026.json"
+  },
+  "adiyaman_besni": {
+    "district_id": "9159",
+    "sehir": "ADIYAMAN",
+    "ilce": "BESNİ",
+    "file_name": "tr-adiyaman-besni-2026.json"
+  },
+  "adiyaman_celikhan": {
+    "district_id": "9160",
+    "sehir": "ADIYAMAN",
+    "ilce": "ÇELİKHAN",
+    "file_name": "tr-adiyaman-celikhan-2026.json"
+  },
+  "adiyaman_gerger": {
+    "district_id": "9161",
+    "sehir": "ADIYAMAN",
+    "ilce": "GERGER",
+    "file_name": "tr-adiyaman-gerger-2026.json"
+  },
+  "adiyaman_golbasi": {
+    "district_id": "9162",
+    "sehir": "ADIYAMAN",
+    "ilce": "GÖLBAŞI",
+    "file_name": "tr-adiyaman-golbasi-2026.json"
+  },
+  "adiyaman_kahta": {
+    "district_id": "9163",
+    "sehir": "ADIYAMAN",
+    "ilce": "KAHTA",
+    "file_name": "tr-adiyaman-kahta-2026.json"
+  },
+  "adiyaman_samsat": {
+    "district_id": "9164",
+    "sehir": "ADIYAMAN",
+    "ilce": "SAMSAT",
+    "file_name": "tr-adiyaman-samsat-2026.json"
+  },
+  "adiyaman_sincik": {
+    "district_id": "9165",
+    "sehir": "ADIYAMAN",
+    "ilce": "SİNCİK",
+    "file_name": "tr-adiyaman-sincik-2026.json"
+  },
+  "adiyaman_tut": {
+    "district_id": "9166",
+    "sehir": "ADIYAMAN",
+    "ilce": "TUT",
+    "file_name": "tr-adiyaman-tut-2026.json"
+  },
+  "afyonkarahisar_afyonkarahisar": {
+    "district_id": "9167",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "AFYONKARAHİSAR",
+    "file_name": "tr-afyonkarahisar-afyonkarahisar-2026.json"
+  },
+  "afyonkarahisar_basmakci": {
+    "district_id": "9168",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "BAŞMAKÇI",
+    "file_name": "tr-afyonkarahisar-basmakci-2026.json"
+  },
+  "afyonkarahisar_bayat": {
+    "district_id": "9169",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "BAYAT",
+    "file_name": "tr-afyonkarahisar-bayat-2026.json"
+  },
+  "afyonkarahisar_bolvadin": {
+    "district_id": "9170",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "BOLVADİN",
+    "file_name": "tr-afyonkarahisar-bolvadin-2026.json"
+  },
+  "afyonkarahisar_cay": {
+    "district_id": "9171",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "ÇAY",
+    "file_name": "tr-afyonkarahisar-cay-2026.json"
+  },
+  "afyonkarahisar_cobanlar": {
+    "district_id": "9172",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "ÇOBANLAR",
+    "file_name": "tr-afyonkarahisar-cobanlar-2026.json"
+  },
+  "afyonkarahisar_dazkiri": {
+    "district_id": "9173",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "DAZKIRI",
+    "file_name": "tr-afyonkarahisar-dazkiri-2026.json"
+  },
+  "afyonkarahisar_dinar": {
+    "district_id": "9174",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "DİNAR",
+    "file_name": "tr-afyonkarahisar-dinar-2026.json"
+  },
+  "afyonkarahisar_emirdag": {
+    "district_id": "9175",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "EMİRDAĞ",
+    "file_name": "tr-afyonkarahisar-emirdag-2026.json"
+  },
+  "afyonkarahisar_evciler": {
+    "district_id": "9176",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "EVCİLER",
+    "file_name": "tr-afyonkarahisar-evciler-2026.json"
+  },
+  "afyonkarahisar_hocalar": {
+    "district_id": "9177",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "HOCALAR",
+    "file_name": "tr-afyonkarahisar-hocalar-2026.json"
+  },
+  "afyonkarahisar_ihsaniye": {
+    "district_id": "9178",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "İHSANİYE",
+    "file_name": "tr-afyonkarahisar-ihsaniye-2026.json"
+  },
+  "afyonkarahisar_iscehisar": {
+    "district_id": "9179",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "İSCEHİSAR",
+    "file_name": "tr-afyonkarahisar-iscehisar-2026.json"
+  },
+  "afyonkarahisar_kiziloren": {
+    "district_id": "9180",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "KIZILÖREN",
+    "file_name": "tr-afyonkarahisar-kiziloren-2026.json"
+  },
+  "afyonkarahisar_sandikli": {
+    "district_id": "9181",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "SANDIKLI",
+    "file_name": "tr-afyonkarahisar-sandikli-2026.json"
+  },
+  "afyonkarahisar_sinanpasa": {
+    "district_id": "9182",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "SİNANPAŞA",
+    "file_name": "tr-afyonkarahisar-sinanpasa-2026.json"
+  },
+  "afyonkarahisar_suhut": {
+    "district_id": "9183",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "ŞUHUT",
+    "file_name": "tr-afyonkarahisar-suhut-2026.json"
+  },
+  "afyonkarahisar_sultandagi": {
+    "district_id": "9184",
+    "sehir": "AFYONKARAHİSAR",
+    "ilce": "SULTANDAĞI",
+    "file_name": "tr-afyonkarahisar-sultandagi-2026.json"
+  },
+  "agri_agri": {
+    "district_id": "9185",
+    "sehir": "AĞRI",
+    "ilce": "AĞRI",
+    "file_name": "tr-agri-agri-2026.json"
+  },
+  "agri_diyadin": {
+    "district_id": "9186",
+    "sehir": "AĞRI",
+    "ilce": "DİYADİN",
+    "file_name": "tr-agri-diyadin-2026.json"
+  },
+  "agri_dogubeyazit": {
+    "district_id": "9187",
+    "sehir": "AĞRI",
+    "ilce": "DOĞUBEYAZIT",
+    "file_name": "tr-agri-dogubeyazit-2026.json"
+  },
+  "agri_eleskirt": {
+    "district_id": "9188",
+    "sehir": "AĞRI",
+    "ilce": "ELEŞKİRT",
+    "file_name": "tr-agri-eleskirt-2026.json"
+  },
+  "agri_patnos": {
+    "district_id": "9189",
+    "sehir": "AĞRI",
+    "ilce": "PATNOS",
+    "file_name": "tr-agri-patnos-2026.json"
+  },
+  "agri_taslicay": {
+    "district_id": "9190",
+    "sehir": "AĞRI",
+    "ilce": "TAŞLIÇAY",
+    "file_name": "tr-agri-taslicay-2026.json"
+  },
+  "agri_tutak": {
+    "district_id": "9191",
+    "sehir": "AĞRI",
+    "ilce": "TUTAK",
+    "file_name": "tr-agri-tutak-2026.json"
+  },
+  "aksaray_agacoren": {
+    "district_id": "9192",
+    "sehir": "AKSARAY",
+    "ilce": "AĞAÇÖREN",
+    "file_name": "tr-aksaray-agacoren-2026.json"
+  },
+  "aksaray_aksaray": {
+    "district_id": "9193",
+    "sehir": "AKSARAY",
+    "ilce": "AKSARAY",
+    "file_name": "tr-aksaray-aksaray-2026.json"
+  },
+  "aksaray_eskil": {
+    "district_id": "9194",
+    "sehir": "AKSARAY",
+    "ilce": "ESKİL",
+    "file_name": "tr-aksaray-eskil-2026.json"
+  },
+  "aksaray_gulagac": {
+    "district_id": "9195",
+    "sehir": "AKSARAY",
+    "ilce": "GÜLAĞAÇ",
+    "file_name": "tr-aksaray-gulagac-2026.json"
+  },
+  "aksaray_guzelyurt": {
+    "district_id": "9196",
+    "sehir": "AKSARAY",
+    "ilce": "GÜZELYURT",
+    "file_name": "tr-aksaray-guzelyurt-2026.json"
+  },
+  "aksaray_ortakoy": {
+    "district_id": "17877",
+    "sehir": "AKSARAY",
+    "ilce": "ORTAKÖY",
+    "file_name": "tr-aksaray-ortakoy-2026.json"
+  },
+  "aksaray_sariyahsi": {
+    "district_id": "9197",
+    "sehir": "AKSARAY",
+    "ilce": "SARIYAHŞİ",
+    "file_name": "tr-aksaray-sariyahsi-2026.json"
+  },
+  "aksaray_sultanhani": {
+    "district_id": "20069",
+    "sehir": "AKSARAY",
+    "ilce": "SULTANHANI",
+    "file_name": "tr-aksaray-sultanhani-2026.json"
+  },
+  "amasya_amasya": {
+    "district_id": "9198",
+    "sehir": "AMASYA",
+    "ilce": "AMASYA",
+    "file_name": "tr-amasya-amasya-2026.json"
+  },
+  "amasya_goynucek": {
+    "district_id": "9199",
+    "sehir": "AMASYA",
+    "ilce": "GÖYNÜCEK",
+    "file_name": "tr-amasya-goynucek-2026.json"
+  },
+  "amasya_gumushacikoy": {
+    "district_id": "9200",
+    "sehir": "AMASYA",
+    "ilce": "GÜMÜŞHACIKÖY",
+    "file_name": "tr-amasya-gumushacikoy-2026.json"
+  },
+  "amasya_hamamozu": {
+    "district_id": "9201",
+    "sehir": "AMASYA",
+    "ilce": "HAMAMÖZÜ",
+    "file_name": "tr-amasya-hamamozu-2026.json"
+  },
+  "amasya_merzifon": {
+    "district_id": "9202",
+    "sehir": "AMASYA",
+    "ilce": "MERZİFON",
+    "file_name": "tr-amasya-merzifon-2026.json"
+  },
+  "amasya_suluova": {
+    "district_id": "9203",
+    "sehir": "AMASYA",
+    "ilce": "SULUOVA",
+    "file_name": "tr-amasya-suluova-2026.json"
+  },
+  "amasya_tasova": {
+    "district_id": "9204",
+    "sehir": "AMASYA",
+    "ilce": "TAŞOVA",
+    "file_name": "tr-amasya-tasova-2026.json"
+  },
+  "ankara_akyurt": {
+    "district_id": "9205",
+    "sehir": "ANKARA",
+    "ilce": "AKYURT",
+    "file_name": "tr-ankara-akyurt-2026.json"
+  },
+  "ankara_ankara": {
+    "district_id": "9206",
+    "sehir": "ANKARA",
+    "ilce": "ANKARA",
+    "file_name": "tr-ankara-ankara-2026.json"
+  },
+  "ankara_ayas": {
+    "district_id": "9207",
+    "sehir": "ANKARA",
+    "ilce": "AYAŞ",
+    "file_name": "tr-ankara-ayas-2026.json"
+  },
+  "ankara_bala": {
+    "district_id": "9208",
+    "sehir": "ANKARA",
+    "ilce": "BALA",
+    "file_name": "tr-ankara-bala-2026.json"
+  },
+  "ankara_beypazari": {
+    "district_id": "9209",
+    "sehir": "ANKARA",
+    "ilce": "BEYPAZARI",
+    "file_name": "tr-ankara-beypazari-2026.json"
+  },
+  "ankara_camlidere": {
+    "district_id": "9210",
+    "sehir": "ANKARA",
+    "ilce": "ÇAMLIDERE",
+    "file_name": "tr-ankara-camlidere-2026.json"
+  },
+  "ankara_cubuk": {
+    "district_id": "9211",
+    "sehir": "ANKARA",
+    "ilce": "CUBUK",
+    "file_name": "tr-ankara-cubuk-2026.json"
+  },
+  "ankara_elmadag": {
+    "district_id": "9212",
+    "sehir": "ANKARA",
+    "ilce": "ELMADAĞ",
+    "file_name": "tr-ankara-elmadag-2026.json"
+  },
+  "ankara_evren": {
+    "district_id": "9213",
+    "sehir": "ANKARA",
+    "ilce": "EVREN",
+    "file_name": "tr-ankara-evren-2026.json"
+  },
+  "ankara_gudul": {
+    "district_id": "9214",
+    "sehir": "ANKARA",
+    "ilce": "GÜDÜL",
+    "file_name": "tr-ankara-gudul-2026.json"
+  },
+  "ankara_haymana": {
+    "district_id": "9215",
+    "sehir": "ANKARA",
+    "ilce": "HAYMANA",
+    "file_name": "tr-ankara-haymana-2026.json"
+  },
+  "ankara_kahramankazan": {
+    "district_id": "9217",
+    "sehir": "ANKARA",
+    "ilce": "KAHRAMANKAZAN",
+    "file_name": "tr-ankara-kahramankazan-2026.json"
+  },
+  "ankara_kalecik": {
+    "district_id": "9216",
+    "sehir": "ANKARA",
+    "ilce": "KALECİK",
+    "file_name": "tr-ankara-kalecik-2026.json"
+  },
+  "ankara_kizilcahamam": {
+    "district_id": "9218",
+    "sehir": "ANKARA",
+    "ilce": "KIZILCAHAMAM",
+    "file_name": "tr-ankara-kizilcahamam-2026.json"
+  },
+  "ankara_nallihan": {
+    "district_id": "9219",
+    "sehir": "ANKARA",
+    "ilce": "NALLIHAN",
+    "file_name": "tr-ankara-nallihan-2026.json"
+  },
+  "ankara_polatli": {
+    "district_id": "9220",
+    "sehir": "ANKARA",
+    "ilce": "POLATLI",
+    "file_name": "tr-ankara-polatli-2026.json"
+  },
+  "ankara_sereflikochisar": {
+    "district_id": "9221",
+    "sehir": "ANKARA",
+    "ilce": "ŞEREFLİKOÇHİSAR",
+    "file_name": "tr-ankara-sereflikochisar-2026.json"
+  },
+  "antalya_akseki": {
+    "district_id": "9222",
+    "sehir": "ANTALYA",
+    "ilce": "AKSEKİ",
+    "file_name": "tr-antalya-akseki-2026.json"
+  },
+  "antalya_aksu": {
+    "district_id": "9223",
+    "sehir": "ANTALYA",
+    "ilce": "AKSU",
+    "file_name": "tr-antalya-aksu-2026.json"
+  },
+  "antalya_alanya": {
+    "district_id": "9224",
+    "sehir": "ANTALYA",
+    "ilce": "ALANYA",
+    "file_name": "tr-antalya-alanya-2026.json"
+  },
+  "antalya_antalya": {
+    "district_id": "9225",
+    "sehir": "ANTALYA",
+    "ilce": "ANTALYA",
+    "file_name": "tr-antalya-antalya-2026.json"
+  },
+  "antalya_demre": {
+    "district_id": "9226",
+    "sehir": "ANTALYA",
+    "ilce": "DEMRE",
+    "file_name": "tr-antalya-demre-2026.json"
+  },
+  "antalya_elmali": {
+    "district_id": "9227",
+    "sehir": "ANTALYA",
+    "ilce": "ELMALI",
+    "file_name": "tr-antalya-elmali-2026.json"
+  },
+  "antalya_finike": {
+    "district_id": "9228",
+    "sehir": "ANTALYA",
+    "ilce": "FİNİKE",
+    "file_name": "tr-antalya-finike-2026.json"
+  },
+  "antalya_gazipasa": {
+    "district_id": "9229",
+    "sehir": "ANTALYA",
+    "ilce": "GAZİPAŞA",
+    "file_name": "tr-antalya-gazipasa-2026.json"
+  },
+  "antalya_gundogmus": {
+    "district_id": "9230",
+    "sehir": "ANTALYA",
+    "ilce": "GÜNDOĞMUŞ",
+    "file_name": "tr-antalya-gundogmus-2026.json"
+  },
+  "antalya_ibradi": {
+    "district_id": "9231",
+    "sehir": "ANTALYA",
+    "ilce": "İBRADI",
+    "file_name": "tr-antalya-ibradi-2026.json"
+  },
+  "antalya_kas": {
+    "district_id": "9232",
+    "sehir": "ANTALYA",
+    "ilce": "KAŞ",
+    "file_name": "tr-antalya-kas-2026.json"
+  },
+  "antalya_kemer": {
+    "district_id": "9233",
+    "sehir": "ANTALYA",
+    "ilce": "KEMER",
+    "file_name": "tr-antalya-kemer-2026.json"
+  },
+  "antalya_korkuteli": {
+    "district_id": "9234",
+    "sehir": "ANTALYA",
+    "ilce": "KORKUTELİ",
+    "file_name": "tr-antalya-korkuteli-2026.json"
+  },
+  "antalya_kumluca": {
+    "district_id": "9235",
+    "sehir": "ANTALYA",
+    "ilce": "KUMLUCA",
+    "file_name": "tr-antalya-kumluca-2026.json"
+  },
+  "antalya_manavgat": {
+    "district_id": "9236",
+    "sehir": "ANTALYA",
+    "ilce": "MANAVGAT",
+    "file_name": "tr-antalya-manavgat-2026.json"
+  },
+  "antalya_serik": {
+    "district_id": "9237",
+    "sehir": "ANTALYA",
+    "ilce": "SERİK",
+    "file_name": "tr-antalya-serik-2026.json"
+  },
+  "ardahan_ardahan": {
+    "district_id": "9238",
+    "sehir": "ARDAHAN",
+    "ilce": "ARDAHAN",
+    "file_name": "tr-ardahan-ardahan-2026.json"
+  },
+  "ardahan_cildir": {
+    "district_id": "9239",
+    "sehir": "ARDAHAN",
+    "ilce": "ÇILDIR",
+    "file_name": "tr-ardahan-cildir-2026.json"
+  },
+  "ardahan_damal": {
+    "district_id": "9240",
+    "sehir": "ARDAHAN",
+    "ilce": "DAMAL",
+    "file_name": "tr-ardahan-damal-2026.json"
+  },
+  "ardahan_gole": {
+    "district_id": "9241",
+    "sehir": "ARDAHAN",
+    "ilce": "GÖLE",
+    "file_name": "tr-ardahan-gole-2026.json"
+  },
+  "ardahan_hanak": {
+    "district_id": "9242",
+    "sehir": "ARDAHAN",
+    "ilce": "HANAK",
+    "file_name": "tr-ardahan-hanak-2026.json"
+  },
+  "ardahan_posof": {
+    "district_id": "9243",
+    "sehir": "ARDAHAN",
+    "ilce": "POSOF",
+    "file_name": "tr-ardahan-posof-2026.json"
+  },
+  "artvin_ardanuc": {
+    "district_id": "9244",
+    "sehir": "ARTVİN",
+    "ilce": "ARDANUÇ",
+    "file_name": "tr-artvin-ardanuc-2026.json"
+  },
+  "artvin_arhavi": {
+    "district_id": "9245",
+    "sehir": "ARTVİN",
+    "ilce": "ARHAVİ",
+    "file_name": "tr-artvin-arhavi-2026.json"
+  },
+  "artvin_artvin": {
+    "district_id": "9246",
+    "sehir": "ARTVİN",
+    "ilce": "ARTVİN",
+    "file_name": "tr-artvin-artvin-2026.json"
+  },
+  "artvin_borcka": {
+    "district_id": "9247",
+    "sehir": "ARTVİN",
+    "ilce": "BORÇKA",
+    "file_name": "tr-artvin-borcka-2026.json"
+  },
+  "artvin_hopa": {
+    "district_id": "9248",
+    "sehir": "ARTVİN",
+    "ilce": "HOPA",
+    "file_name": "tr-artvin-hopa-2026.json"
+  },
+  "artvin_kemalpasa": {
+    "district_id": "20070",
+    "sehir": "ARTVİN",
+    "ilce": "KEMALPAŞA",
+    "file_name": "tr-artvin-kemalpasa-2026.json"
+  },
+  "artvin_murgul": {
+    "district_id": "9249",
+    "sehir": "ARTVİN",
+    "ilce": "MURGUL",
+    "file_name": "tr-artvin-murgul-2026.json"
+  },
+  "artvin_savsat": {
+    "district_id": "9250",
+    "sehir": "ARTVİN",
+    "ilce": "ŞAVŞAT",
+    "file_name": "tr-artvin-savsat-2026.json"
+  },
+  "artvin_yusufeli": {
+    "district_id": "9251",
+    "sehir": "ARTVİN",
+    "ilce": "YUSUFELİ",
+    "file_name": "tr-artvin-yusufeli-2026.json"
+  },
+  "aydin_aydin": {
+    "district_id": "9252",
+    "sehir": "AYDIN",
+    "ilce": "AYDIN",
+    "file_name": "tr-aydin-aydin-2026.json"
+  },
+  "aydin_bozdogan": {
+    "district_id": "9253",
+    "sehir": "AYDIN",
+    "ilce": "BOZDOĞAN",
+    "file_name": "tr-aydin-bozdogan-2026.json"
+  },
+  "aydin_buharkent": {
+    "district_id": "9254",
+    "sehir": "AYDIN",
+    "ilce": "BUHARKENT",
+    "file_name": "tr-aydin-buharkent-2026.json"
+  },
+  "aydin_cine": {
+    "district_id": "9255",
+    "sehir": "AYDIN",
+    "ilce": "ÇİNE",
+    "file_name": "tr-aydin-cine-2026.json"
+  },
+  "aydin_didim": {
+    "district_id": "9256",
+    "sehir": "AYDIN",
+    "ilce": "DİDİM",
+    "file_name": "tr-aydin-didim-2026.json"
+  },
+  "aydin_germencik": {
+    "district_id": "9257",
+    "sehir": "AYDIN",
+    "ilce": "GERMENCİK",
+    "file_name": "tr-aydin-germencik-2026.json"
+  },
+  "aydin_incirliova": {
+    "district_id": "9258",
+    "sehir": "AYDIN",
+    "ilce": "İNCİRLİOVA",
+    "file_name": "tr-aydin-incirliova-2026.json"
+  },
+  "aydin_karacasu": {
+    "district_id": "9259",
+    "sehir": "AYDIN",
+    "ilce": "KARACASU",
+    "file_name": "tr-aydin-karacasu-2026.json"
+  },
+  "aydin_karpuzlu": {
+    "district_id": "9260",
+    "sehir": "AYDIN",
+    "ilce": "KARPUZLU",
+    "file_name": "tr-aydin-karpuzlu-2026.json"
+  },
+  "aydin_kocarli": {
+    "district_id": "9261",
+    "sehir": "AYDIN",
+    "ilce": "KOÇARLI",
+    "file_name": "tr-aydin-kocarli-2026.json"
+  },
+  "aydin_kosk": {
+    "district_id": "9262",
+    "sehir": "AYDIN",
+    "ilce": "KÖŞK",
+    "file_name": "tr-aydin-kosk-2026.json"
+  },
+  "aydin_kusadasi": {
+    "district_id": "9263",
+    "sehir": "AYDIN",
+    "ilce": "KUŞADASI",
+    "file_name": "tr-aydin-kusadasi-2026.json"
+  },
+  "aydin_kuyucak": {
+    "district_id": "9264",
+    "sehir": "AYDIN",
+    "ilce": "KUYUCAK",
+    "file_name": "tr-aydin-kuyucak-2026.json"
+  },
+  "aydin_nazilli": {
+    "district_id": "9265",
+    "sehir": "AYDIN",
+    "ilce": "NAZİLLİ",
+    "file_name": "tr-aydin-nazilli-2026.json"
+  },
+  "aydin_soke": {
+    "district_id": "9266",
+    "sehir": "AYDIN",
+    "ilce": "SÖKE",
+    "file_name": "tr-aydin-soke-2026.json"
+  },
+  "aydin_sultanhisar": {
+    "district_id": "9267",
+    "sehir": "AYDIN",
+    "ilce": "SULTANHİSAR",
+    "file_name": "tr-aydin-sultanhisar-2026.json"
+  },
+  "aydin_yenipazar-a": {
+    "district_id": "9268",
+    "sehir": "AYDIN",
+    "ilce": "YENİPAZAR (A)",
+    "file_name": "tr-aydin-yenipazar-a-2026.json"
+  },
+  "balikesir_ayvalik": {
+    "district_id": "9269",
+    "sehir": "BALIKESİR",
+    "ilce": "AYVALIK",
+    "file_name": "tr-balikesir-ayvalik-2026.json"
+  },
+  "balikesir_balikesir": {
+    "district_id": "9270",
+    "sehir": "BALIKESİR",
+    "ilce": "BALIKESİR",
+    "file_name": "tr-balikesir-balikesir-2026.json"
+  },
+  "balikesir_balya": {
+    "district_id": "9271",
+    "sehir": "BALIKESİR",
+    "ilce": "BALYA",
+    "file_name": "tr-balikesir-balya-2026.json"
+  },
+  "balikesir_bandirma": {
+    "district_id": "17917",
+    "sehir": "BALIKESİR",
+    "ilce": "BANDIRMA",
+    "file_name": "tr-balikesir-bandirma-2026.json"
+  },
+  "balikesir_bigadic": {
+    "district_id": "9272",
+    "sehir": "BALIKESİR",
+    "ilce": "BİGADİÇ",
+    "file_name": "tr-balikesir-bigadic-2026.json"
+  },
+  "balikesir_burhaniye": {
+    "district_id": "9273",
+    "sehir": "BALIKESİR",
+    "ilce": "BURHANİYE",
+    "file_name": "tr-balikesir-burhaniye-2026.json"
+  },
+  "balikesir_dursunbey": {
+    "district_id": "9274",
+    "sehir": "BALIKESİR",
+    "ilce": "DURSUNBEY",
+    "file_name": "tr-balikesir-dursunbey-2026.json"
+  },
+  "balikesir_edremit": {
+    "district_id": "9275",
+    "sehir": "BALIKESİR",
+    "ilce": "EDREMİT",
+    "file_name": "tr-balikesir-edremit-2026.json"
+  },
+  "balikesir_erdek": {
+    "district_id": "17881",
+    "sehir": "BALIKESİR",
+    "ilce": "ERDEK",
+    "file_name": "tr-balikesir-erdek-2026.json"
+  },
+  "balikesir_gomec": {
+    "district_id": "9276",
+    "sehir": "BALIKESİR",
+    "ilce": "GÖMEÇ",
+    "file_name": "tr-balikesir-gomec-2026.json"
+  },
+  "balikesir_gonen": {
+    "district_id": "9277",
+    "sehir": "BALIKESİR",
+    "ilce": "GÖNEN",
+    "file_name": "tr-balikesir-gonen-2026.json"
+  },
+  "balikesir_havran": {
+    "district_id": "9278",
+    "sehir": "BALIKESİR",
+    "ilce": "HAVRAN",
+    "file_name": "tr-balikesir-havran-2026.json"
+  },
+  "balikesir_ivrindi": {
+    "district_id": "9279",
+    "sehir": "BALIKESİR",
+    "ilce": "İVRİNDİ",
+    "file_name": "tr-balikesir-ivrindi-2026.json"
+  },
+  "balikesir_kepsut": {
+    "district_id": "9280",
+    "sehir": "BALIKESİR",
+    "ilce": "KEPSUT",
+    "file_name": "tr-balikesir-kepsut-2026.json"
+  },
+  "balikesir_manyas": {
+    "district_id": "17918",
+    "sehir": "BALIKESİR",
+    "ilce": "MANYAS",
+    "file_name": "tr-balikesir-manyas-2026.json"
+  },
+  "balikesir_marmara": {
+    "district_id": "9281",
+    "sehir": "BALIKESİR",
+    "ilce": "MARMARA",
+    "file_name": "tr-balikesir-marmara-2026.json"
+  },
+  "balikesir_savastepe": {
+    "district_id": "9282",
+    "sehir": "BALIKESİR",
+    "ilce": "SAVAŞTEPE",
+    "file_name": "tr-balikesir-savastepe-2026.json"
+  },
+  "balikesir_sindirgi": {
+    "district_id": "9283",
+    "sehir": "BALIKESİR",
+    "ilce": "SINDIRGI",
+    "file_name": "tr-balikesir-sindirgi-2026.json"
+  },
+  "balikesir_susurluk": {
+    "district_id": "9284",
+    "sehir": "BALIKESİR",
+    "ilce": "SUSURLUK",
+    "file_name": "tr-balikesir-susurluk-2026.json"
+  },
+  "bartin_bartin": {
+    "district_id": "9285",
+    "sehir": "BARTIN",
+    "ilce": "BARTIN",
+    "file_name": "tr-bartin-bartin-2026.json"
+  },
+  "bartin_kurucasile": {
+    "district_id": "9286",
+    "sehir": "BARTIN",
+    "ilce": "KURUCAŞİLE",
+    "file_name": "tr-bartin-kurucasile-2026.json"
+  },
+  "bartin_ulus": {
+    "district_id": "9287",
+    "sehir": "BARTIN",
+    "ilce": "ULUS",
+    "file_name": "tr-bartin-ulus-2026.json"
+  },
+  "batman_batman": {
+    "district_id": "9288",
+    "sehir": "BATMAN",
+    "ilce": "BATMAN",
+    "file_name": "tr-batman-batman-2026.json"
+  },
+  "batman_besiri": {
+    "district_id": "9289",
+    "sehir": "BATMAN",
+    "ilce": "BEŞİRİ",
+    "file_name": "tr-batman-besiri-2026.json"
+  },
+  "batman_gercus": {
+    "district_id": "9290",
+    "sehir": "BATMAN",
+    "ilce": "GERCÜŞ",
+    "file_name": "tr-batman-gercus-2026.json"
+  },
+  "batman_hasankeyf": {
+    "district_id": "9291",
+    "sehir": "BATMAN",
+    "ilce": "HASANKEYF",
+    "file_name": "tr-batman-hasankeyf-2026.json"
+  },
+  "batman_kozluk": {
+    "district_id": "9292",
+    "sehir": "BATMAN",
+    "ilce": "KOZLUK",
+    "file_name": "tr-batman-kozluk-2026.json"
+  },
+  "batman_sason": {
+    "district_id": "9293",
+    "sehir": "BATMAN",
+    "ilce": "SASON",
+    "file_name": "tr-batman-sason-2026.json"
+  },
+  "bayburt_aydintepe": {
+    "district_id": "9294",
+    "sehir": "BAYBURT",
+    "ilce": "AYDINTEPE",
+    "file_name": "tr-bayburt-aydintepe-2026.json"
+  },
+  "bayburt_bayburt": {
+    "district_id": "9295",
+    "sehir": "BAYBURT",
+    "ilce": "BAYBURT",
+    "file_name": "tr-bayburt-bayburt-2026.json"
+  },
+  "bayburt_demirozu": {
+    "district_id": "9296",
+    "sehir": "BAYBURT",
+    "ilce": "DEMİRÖZÜ",
+    "file_name": "tr-bayburt-demirozu-2026.json"
+  },
+  "bilecik_bilecik": {
+    "district_id": "9297",
+    "sehir": "BİLECİK",
+    "ilce": "BİLECİK",
+    "file_name": "tr-bilecik-bilecik-2026.json"
+  },
+  "bilecik_bozuyuk": {
+    "district_id": "9298",
+    "sehir": "BİLECİK",
+    "ilce": "BOZÜYÜK",
+    "file_name": "tr-bilecik-bozuyuk-2026.json"
+  },
+  "bilecik_golpazari": {
+    "district_id": "9299",
+    "sehir": "BİLECİK",
+    "ilce": "GÖLPAZARI",
+    "file_name": "tr-bilecik-golpazari-2026.json"
+  },
+  "bilecik_inhisar": {
+    "district_id": "9300",
+    "sehir": "BİLECİK",
+    "ilce": "İNHİSAR",
+    "file_name": "tr-bilecik-inhisar-2026.json"
+  },
+  "bilecik_osmaneli": {
+    "district_id": "17895",
+    "sehir": "BİLECİK",
+    "ilce": "OSMANELİ",
+    "file_name": "tr-bilecik-osmaneli-2026.json"
+  },
+  "bilecik_pazaryeri": {
+    "district_id": "17896",
+    "sehir": "BİLECİK",
+    "ilce": "PAZARYERİ",
+    "file_name": "tr-bilecik-pazaryeri-2026.json"
+  },
+  "bilecik_sogut": {
+    "district_id": "9301",
+    "sehir": "BİLECİK",
+    "ilce": "SÖĞÜT",
+    "file_name": "tr-bilecik-sogut-2026.json"
+  },
+  "bilecik_yenipazar": {
+    "district_id": "9302",
+    "sehir": "BİLECİK",
+    "ilce": "YENİPAZAR",
+    "file_name": "tr-bilecik-yenipazar-2026.json"
+  },
+  "bingol_adakli": {
+    "district_id": "17889",
+    "sehir": "BİNGÖL",
+    "ilce": "ADAKLI",
+    "file_name": "tr-bingol-adakli-2026.json"
+  },
+  "bingol_bingol": {
+    "district_id": "9303",
+    "sehir": "BİNGÖL",
+    "ilce": "BİNGÖL",
+    "file_name": "tr-bingol-bingol-2026.json"
+  },
+  "bingol_karliova": {
+    "district_id": "9304",
+    "sehir": "BİNGÖL",
+    "ilce": "KARLIOVA",
+    "file_name": "tr-bingol-karliova-2026.json"
+  },
+  "bingol_kigi": {
+    "district_id": "9305",
+    "sehir": "BİNGÖL",
+    "ilce": "KİGI",
+    "file_name": "tr-bingol-kigi-2026.json"
+  },
+  "bingol_solhan": {
+    "district_id": "9306",
+    "sehir": "BİNGÖL",
+    "ilce": "SOLHAN",
+    "file_name": "tr-bingol-solhan-2026.json"
+  },
+  "bingol_yayladere": {
+    "district_id": "9307",
+    "sehir": "BİNGÖL",
+    "ilce": "YAYLADERE",
+    "file_name": "tr-bingol-yayladere-2026.json"
+  },
+  "bingol_yedisu": {
+    "district_id": "9308",
+    "sehir": "BİNGÖL",
+    "ilce": "YEDİSU",
+    "file_name": "tr-bingol-yedisu-2026.json"
+  },
+  "bitlis_adilcevaz": {
+    "district_id": "9309",
+    "sehir": "BİTLİS",
+    "ilce": "ADİLCEVAZ",
+    "file_name": "tr-bitlis-adilcevaz-2026.json"
+  },
+  "bitlis_ahlat": {
+    "district_id": "9310",
+    "sehir": "BİTLİS",
+    "ilce": "AHLAT",
+    "file_name": "tr-bitlis-ahlat-2026.json"
+  },
+  "bitlis_bitlis": {
+    "district_id": "9311",
+    "sehir": "BİTLİS",
+    "ilce": "BİTLİS",
+    "file_name": "tr-bitlis-bitlis-2026.json"
+  },
+  "bitlis_guroymak": {
+    "district_id": "17887",
+    "sehir": "BİTLİS",
+    "ilce": "GÜROYMAK",
+    "file_name": "tr-bitlis-guroymak-2026.json"
+  },
+  "bitlis_hizan": {
+    "district_id": "9312",
+    "sehir": "BİTLİS",
+    "ilce": "HİZAN",
+    "file_name": "tr-bitlis-hizan-2026.json"
+  },
+  "bitlis_mutki": {
+    "district_id": "9313",
+    "sehir": "BİTLİS",
+    "ilce": "MUTKİ",
+    "file_name": "tr-bitlis-mutki-2026.json"
+  },
+  "bitlis_tatvan": {
+    "district_id": "9314",
+    "sehir": "BİTLİS",
+    "ilce": "TATVAN",
+    "file_name": "tr-bitlis-tatvan-2026.json"
+  },
+  "bolu_bolu": {
+    "district_id": "9315",
+    "sehir": "BOLU",
+    "ilce": "BOLU",
+    "file_name": "tr-bolu-bolu-2026.json"
+  },
+  "bolu_dortdivan": {
+    "district_id": "9316",
+    "sehir": "BOLU",
+    "ilce": "DÖRTDİVAN",
+    "file_name": "tr-bolu-dortdivan-2026.json"
+  },
+  "bolu_gerede": {
+    "district_id": "9317",
+    "sehir": "BOLU",
+    "ilce": "GEREDE",
+    "file_name": "tr-bolu-gerede-2026.json"
+  },
+  "bolu_goynuk": {
+    "district_id": "9318",
+    "sehir": "BOLU",
+    "ilce": "GÖYNÜK",
+    "file_name": "tr-bolu-goynuk-2026.json"
+  },
+  "bolu_kibriscik": {
+    "district_id": "9319",
+    "sehir": "BOLU",
+    "ilce": "KIBRISCIK",
+    "file_name": "tr-bolu-kibriscik-2026.json"
+  },
+  "bolu_mengen": {
+    "district_id": "9320",
+    "sehir": "BOLU",
+    "ilce": "MENGEN",
+    "file_name": "tr-bolu-mengen-2026.json"
+  },
+  "bolu_mudurnu": {
+    "district_id": "9321",
+    "sehir": "BOLU",
+    "ilce": "MUDURNU",
+    "file_name": "tr-bolu-mudurnu-2026.json"
+  },
+  "bolu_seben": {
+    "district_id": "9322",
+    "sehir": "BOLU",
+    "ilce": "SEBEN",
+    "file_name": "tr-bolu-seben-2026.json"
+  },
+  "bolu_yenicaga": {
+    "district_id": "9323",
+    "sehir": "BOLU",
+    "ilce": "YENİÇAĞA",
+    "file_name": "tr-bolu-yenicaga-2026.json"
+  },
+  "burdur_aglasun": {
+    "district_id": "9324",
+    "sehir": "BURDUR",
+    "ilce": "AĞLASUN",
+    "file_name": "tr-burdur-aglasun-2026.json"
+  },
+  "burdur_altinyayla": {
+    "district_id": "9325",
+    "sehir": "BURDUR",
+    "ilce": "ALTINYAYLA",
+    "file_name": "tr-burdur-altinyayla-2026.json"
+  },
+  "burdur_bucak": {
+    "district_id": "9326",
+    "sehir": "BURDUR",
+    "ilce": "BUCAK",
+    "file_name": "tr-burdur-bucak-2026.json"
+  },
+  "burdur_burdur": {
+    "district_id": "9327",
+    "sehir": "BURDUR",
+    "ilce": "BURDUR",
+    "file_name": "tr-burdur-burdur-2026.json"
+  },
+  "burdur_cavdir": {
+    "district_id": "9328",
+    "sehir": "BURDUR",
+    "ilce": "ÇAVDIR",
+    "file_name": "tr-burdur-cavdir-2026.json"
+  },
+  "burdur_celtikci": {
+    "district_id": "9329",
+    "sehir": "BURDUR",
+    "ilce": "ÇELTİKCİ",
+    "file_name": "tr-burdur-celtikci-2026.json"
+  },
+  "burdur_golhisar": {
+    "district_id": "9330",
+    "sehir": "BURDUR",
+    "ilce": "GÖLHİSAR",
+    "file_name": "tr-burdur-golhisar-2026.json"
+  },
+  "burdur_karamanli": {
+    "district_id": "9331",
+    "sehir": "BURDUR",
+    "ilce": "KARAMANLI",
+    "file_name": "tr-burdur-karamanli-2026.json"
+  },
+  "burdur_kemer-b": {
+    "district_id": "9332",
+    "sehir": "BURDUR",
+    "ilce": "KEMER (B)",
+    "file_name": "tr-burdur-kemer-b-2026.json"
+  },
+  "burdur_tefenni": {
+    "district_id": "9333",
+    "sehir": "BURDUR",
+    "ilce": "TEFENNİ",
+    "file_name": "tr-burdur-tefenni-2026.json"
+  },
+  "burdur_yesilova": {
+    "district_id": "9334",
+    "sehir": "BURDUR",
+    "ilce": "YEŞİLOVA",
+    "file_name": "tr-burdur-yesilova-2026.json"
+  },
+  "bursa_bursa": {
+    "district_id": "9335",
+    "sehir": "BURSA",
+    "ilce": "BURSA",
+    "file_name": "tr-bursa-bursa-2026.json"
+  },
+  "bursa_buyuk-orhan": {
+    "district_id": "9336",
+    "sehir": "BURSA",
+    "ilce": "BÜYÜK ORHAN",
+    "file_name": "tr-bursa-buyuk-orhan-2026.json"
+  },
+  "bursa_gemlik": {
+    "district_id": "9337",
+    "sehir": "BURSA",
+    "ilce": "GEMLİK",
+    "file_name": "tr-bursa-gemlik-2026.json"
+  },
+  "bursa_harmancik": {
+    "district_id": "9338",
+    "sehir": "BURSA",
+    "ilce": "HARMANCIK",
+    "file_name": "tr-bursa-harmancik-2026.json"
+  },
+  "bursa_inegol": {
+    "district_id": "9339",
+    "sehir": "BURSA",
+    "ilce": "İNEGÖL",
+    "file_name": "tr-bursa-inegol-2026.json"
+  },
+  "bursa_iznik": {
+    "district_id": "9340",
+    "sehir": "BURSA",
+    "ilce": "İZNİK",
+    "file_name": "tr-bursa-iznik-2026.json"
+  },
+  "bursa_karacabey": {
+    "district_id": "9341",
+    "sehir": "BURSA",
+    "ilce": "KARACABEY",
+    "file_name": "tr-bursa-karacabey-2026.json"
+  },
+  "bursa_keles": {
+    "district_id": "9342",
+    "sehir": "BURSA",
+    "ilce": "KELES",
+    "file_name": "tr-bursa-keles-2026.json"
+  },
+  "bursa_kestel": {
+    "district_id": "17893",
+    "sehir": "BURSA",
+    "ilce": "KESTEL",
+    "file_name": "tr-bursa-kestel-2026.json"
+  },
+  "bursa_mudanya": {
+    "district_id": "9343",
+    "sehir": "BURSA",
+    "ilce": "MUDANYA",
+    "file_name": "tr-bursa-mudanya-2026.json"
+  },
+  "bursa_mustafa-kemalpasa": {
+    "district_id": "9344",
+    "sehir": "BURSA",
+    "ilce": "MUSTAFA KEMALPAŞA",
+    "file_name": "tr-bursa-mustafa-kemalpasa-2026.json"
+  },
+  "bursa_orhaneli": {
+    "district_id": "17894",
+    "sehir": "BURSA",
+    "ilce": "ORHANELİ",
+    "file_name": "tr-bursa-orhaneli-2026.json"
+  },
+  "bursa_orhangazi": {
+    "district_id": "9345",
+    "sehir": "BURSA",
+    "ilce": "ORHANGAZİ",
+    "file_name": "tr-bursa-orhangazi-2026.json"
+  },
+  "bursa_yenisehir": {
+    "district_id": "9346",
+    "sehir": "BURSA",
+    "ilce": "YENİŞEHİR",
+    "file_name": "tr-bursa-yenisehir-2026.json"
+  },
+  "canakkale_ayvacik": {
+    "district_id": "9347",
+    "sehir": "ÇANAKKALE",
+    "ilce": "AYVACIK",
+    "file_name": "tr-canakkale-ayvacik-2026.json"
+  },
+  "canakkale_bayramic": {
+    "district_id": "9348",
+    "sehir": "ÇANAKKALE",
+    "ilce": "BAYRAMİÇ",
+    "file_name": "tr-canakkale-bayramic-2026.json"
+  },
+  "canakkale_biga": {
+    "district_id": "9349",
+    "sehir": "ÇANAKKALE",
+    "ilce": "BİGA",
+    "file_name": "tr-canakkale-biga-2026.json"
+  },
+  "canakkale_bozcaada": {
+    "district_id": "9350",
+    "sehir": "ÇANAKKALE",
+    "ilce": "BOZCAADA",
+    "file_name": "tr-canakkale-bozcaada-2026.json"
+  },
+  "canakkale_can": {
+    "district_id": "9351",
+    "sehir": "ÇANAKKALE",
+    "ilce": "ÇAN",
+    "file_name": "tr-canakkale-can-2026.json"
+  },
+  "canakkale_canakkale": {
+    "district_id": "9352",
+    "sehir": "ÇANAKKALE",
+    "ilce": "ÇANAKKALE",
+    "file_name": "tr-canakkale-canakkale-2026.json"
+  },
+  "canakkale_ezine": {
+    "district_id": "17882",
+    "sehir": "ÇANAKKALE",
+    "ilce": "EZİNE",
+    "file_name": "tr-canakkale-ezine-2026.json"
+  },
+  "canakkale_gelibolu": {
+    "district_id": "9353",
+    "sehir": "ÇANAKKALE",
+    "ilce": "GELİBOLU",
+    "file_name": "tr-canakkale-gelibolu-2026.json"
+  },
+  "canakkale_gokceada": {
+    "district_id": "9354",
+    "sehir": "ÇANAKKALE",
+    "ilce": "GÖKÇEADA",
+    "file_name": "tr-canakkale-gokceada-2026.json"
+  },
+  "canakkale_lapseki": {
+    "district_id": "9355",
+    "sehir": "ÇANAKKALE",
+    "ilce": "LAPSEKİ",
+    "file_name": "tr-canakkale-lapseki-2026.json"
+  },
+  "canakkale_yenice": {
+    "district_id": "9356",
+    "sehir": "ÇANAKKALE",
+    "ilce": "YENİCE",
+    "file_name": "tr-canakkale-yenice-2026.json"
+  },
+  "cankiri_atkaracalar": {
+    "district_id": "9357",
+    "sehir": "ÇANKIRI",
+    "ilce": "ATKARACALAR",
+    "file_name": "tr-cankiri-atkaracalar-2026.json"
+  },
+  "cankiri_bayramoren": {
+    "district_id": "9358",
+    "sehir": "ÇANKIRI",
+    "ilce": "BAYRAMÖREN",
+    "file_name": "tr-cankiri-bayramoren-2026.json"
+  },
+  "cankiri_cankiri": {
+    "district_id": "9359",
+    "sehir": "ÇANKIRI",
+    "ilce": "ÇANKIRI",
+    "file_name": "tr-cankiri-cankiri-2026.json"
+  },
+  "cankiri_cerkes": {
+    "district_id": "9360",
+    "sehir": "ÇANKIRI",
+    "ilce": "CERKEŞ",
+    "file_name": "tr-cankiri-cerkes-2026.json"
+  },
+  "cankiri_ilgaz": {
+    "district_id": "9361",
+    "sehir": "ÇANKIRI",
+    "ilce": "ILGAZ",
+    "file_name": "tr-cankiri-ilgaz-2026.json"
+  },
+  "cankiri_kizilirmak": {
+    "district_id": "9362",
+    "sehir": "ÇANKIRI",
+    "ilce": "KIZILIRMAK",
+    "file_name": "tr-cankiri-kizilirmak-2026.json"
+  },
+  "cankiri_kursunlu": {
+    "district_id": "9363",
+    "sehir": "ÇANKIRI",
+    "ilce": "KURŞUNLU",
+    "file_name": "tr-cankiri-kursunlu-2026.json"
+  },
+  "cankiri_orta": {
+    "district_id": "9364",
+    "sehir": "ÇANKIRI",
+    "ilce": "ORTA",
+    "file_name": "tr-cankiri-orta-2026.json"
+  },
+  "cankiri_sabanozu": {
+    "district_id": "9365",
+    "sehir": "ÇANKIRI",
+    "ilce": "ŞABANÖZÜ",
+    "file_name": "tr-cankiri-sabanozu-2026.json"
+  },
+  "cankiri_yaprakli": {
+    "district_id": "9366",
+    "sehir": "ÇANKIRI",
+    "ilce": "YAPRAKLI",
+    "file_name": "tr-cankiri-yaprakli-2026.json"
+  },
+  "corum_alaca": {
+    "district_id": "9367",
+    "sehir": "ÇORUM",
+    "ilce": "ALACA",
+    "file_name": "tr-corum-alaca-2026.json"
+  },
+  "corum_bayat": {
+    "district_id": "9368",
+    "sehir": "ÇORUM",
+    "ilce": "BAYAT",
+    "file_name": "tr-corum-bayat-2026.json"
+  },
+  "corum_bogazkale": {
+    "district_id": "9369",
+    "sehir": "ÇORUM",
+    "ilce": "BOĞAZKALE",
+    "file_name": "tr-corum-bogazkale-2026.json"
+  },
+  "corum_corum": {
+    "district_id": "9370",
+    "sehir": "ÇORUM",
+    "ilce": "ÇORUM",
+    "file_name": "tr-corum-corum-2026.json"
+  },
+  "corum_dodurga": {
+    "district_id": "9371",
+    "sehir": "ÇORUM",
+    "ilce": "DODURGA",
+    "file_name": "tr-corum-dodurga-2026.json"
+  },
+  "corum_iskilip": {
+    "district_id": "9372",
+    "sehir": "ÇORUM",
+    "ilce": "İSKİLİP",
+    "file_name": "tr-corum-iskilip-2026.json"
+  },
+  "corum_kargi": {
+    "district_id": "9373",
+    "sehir": "ÇORUM",
+    "ilce": "KARGI",
+    "file_name": "tr-corum-kargi-2026.json"
+  },
+  "corum_lacin": {
+    "district_id": "9374",
+    "sehir": "ÇORUM",
+    "ilce": "LAÇİN",
+    "file_name": "tr-corum-lacin-2026.json"
+  },
+  "corum_mecitozu": {
+    "district_id": "9375",
+    "sehir": "ÇORUM",
+    "ilce": "MECİTÖZÜ",
+    "file_name": "tr-corum-mecitozu-2026.json"
+  },
+  "corum_oguzlar": {
+    "district_id": "9376",
+    "sehir": "ÇORUM",
+    "ilce": "OĞUZLAR",
+    "file_name": "tr-corum-oguzlar-2026.json"
+  },
+  "corum_ortakoy": {
+    "district_id": "9377",
+    "sehir": "ÇORUM",
+    "ilce": "ORTAKÖY",
+    "file_name": "tr-corum-ortakoy-2026.json"
+  },
+  "corum_osmancik": {
+    "district_id": "9378",
+    "sehir": "ÇORUM",
+    "ilce": "OSMANCIK",
+    "file_name": "tr-corum-osmancik-2026.json"
+  },
+  "corum_sungurlu": {
+    "district_id": "9379",
+    "sehir": "ÇORUM",
+    "ilce": "SUNGURLU",
+    "file_name": "tr-corum-sungurlu-2026.json"
+  },
+  "corum_ugurludag": {
+    "district_id": "9380",
+    "sehir": "ÇORUM",
+    "ilce": "UĞURLUDAĞ",
+    "file_name": "tr-corum-ugurludag-2026.json"
+  },
+  "denizli_acipayam": {
+    "district_id": "19020",
+    "sehir": "DENİZLİ",
+    "ilce": "ACIPAYAM",
+    "file_name": "tr-denizli-acipayam-2026.json"
+  },
+  "denizli_babadag": {
+    "district_id": "9382",
+    "sehir": "DENİZLİ",
+    "ilce": "BABADAĞ",
+    "file_name": "tr-denizli-babadag-2026.json"
+  },
+  "denizli_baklan": {
+    "district_id": "9383",
+    "sehir": "DENİZLİ",
+    "ilce": "BAKLAN",
+    "file_name": "tr-denizli-baklan-2026.json"
+  },
+  "denizli_bekilli": {
+    "district_id": "9384",
+    "sehir": "DENİZLİ",
+    "ilce": "BEKİLLİ",
+    "file_name": "tr-denizli-bekilli-2026.json"
+  },
+  "denizli_beyagac": {
+    "district_id": "9385",
+    "sehir": "DENİZLİ",
+    "ilce": "BEYAĞAÇ",
+    "file_name": "tr-denizli-beyagac-2026.json"
+  },
+  "denizli_bozkurt": {
+    "district_id": "9386",
+    "sehir": "DENİZLİ",
+    "ilce": "BOZKURT",
+    "file_name": "tr-denizli-bozkurt-2026.json"
+  },
+  "denizli_buldan": {
+    "district_id": "9387",
+    "sehir": "DENİZLİ",
+    "ilce": "BULDAN",
+    "file_name": "tr-denizli-buldan-2026.json"
+  },
+  "denizli_cal": {
+    "district_id": "9388",
+    "sehir": "DENİZLİ",
+    "ilce": "ÇAL",
+    "file_name": "tr-denizli-cal-2026.json"
+  },
+  "denizli_cameli": {
+    "district_id": "9389",
+    "sehir": "DENİZLİ",
+    "ilce": "ÇAMELİ",
+    "file_name": "tr-denizli-cameli-2026.json"
+  },
+  "denizli_cardak": {
+    "district_id": "9390",
+    "sehir": "DENİZLİ",
+    "ilce": "ÇARDAK",
+    "file_name": "tr-denizli-cardak-2026.json"
+  },
+  "denizli_civril": {
+    "district_id": "9391",
+    "sehir": "DENİZLİ",
+    "ilce": "ÇİVRİL",
+    "file_name": "tr-denizli-civril-2026.json"
+  },
+  "denizli_denizli": {
+    "district_id": "9392",
+    "sehir": "DENİZLİ",
+    "ilce": "DENİZLİ",
+    "file_name": "tr-denizli-denizli-2026.json"
+  },
+  "denizli_guney": {
+    "district_id": "9381",
+    "sehir": "DENİZLİ",
+    "ilce": "GÜNEY",
+    "file_name": "tr-denizli-guney-2026.json"
+  },
+  "denizli_honaz": {
+    "district_id": "9393",
+    "sehir": "DENİZLİ",
+    "ilce": "HONAZ",
+    "file_name": "tr-denizli-honaz-2026.json"
+  },
+  "denizli_kale": {
+    "district_id": "17899",
+    "sehir": "DENİZLİ",
+    "ilce": "KALE",
+    "file_name": "tr-denizli-kale-2026.json"
+  },
+  "denizli_saraykoy": {
+    "district_id": "9395",
+    "sehir": "DENİZLİ",
+    "ilce": "SARAYKÖY",
+    "file_name": "tr-denizli-saraykoy-2026.json"
+  },
+  "denizli_serinhisar": {
+    "district_id": "9396",
+    "sehir": "DENİZLİ",
+    "ilce": "SERİNHİSAR",
+    "file_name": "tr-denizli-serinhisar-2026.json"
+  },
+  "denizli_tavas": {
+    "district_id": "17900",
+    "sehir": "DENİZLİ",
+    "ilce": "TAVAS",
+    "file_name": "tr-denizli-tavas-2026.json"
+  },
+  "diyarbakir_bismil": {
+    "district_id": "9397",
+    "sehir": "DİYARBAKIR",
+    "ilce": "BİSMİL",
+    "file_name": "tr-diyarbakir-bismil-2026.json"
+  },
+  "diyarbakir_cermik": {
+    "district_id": "9398",
+    "sehir": "DİYARBAKIR",
+    "ilce": "ÇERMİK",
+    "file_name": "tr-diyarbakir-cermik-2026.json"
+  },
+  "diyarbakir_cinar": {
+    "district_id": "9399",
+    "sehir": "DİYARBAKIR",
+    "ilce": "ÇINAR",
+    "file_name": "tr-diyarbakir-cinar-2026.json"
+  },
+  "diyarbakir_cungus": {
+    "district_id": "9400",
+    "sehir": "DİYARBAKIR",
+    "ilce": "ÇÜNGÜŞ",
+    "file_name": "tr-diyarbakir-cungus-2026.json"
+  },
+  "diyarbakir_dicle": {
+    "district_id": "9401",
+    "sehir": "DİYARBAKIR",
+    "ilce": "DİCLE",
+    "file_name": "tr-diyarbakir-dicle-2026.json"
+  },
+  "diyarbakir_diyarbakir": {
+    "district_id": "9402",
+    "sehir": "DİYARBAKIR",
+    "ilce": "DİYARBAKIR",
+    "file_name": "tr-diyarbakir-diyarbakir-2026.json"
+  },
+  "diyarbakir_egil": {
+    "district_id": "9403",
+    "sehir": "DİYARBAKIR",
+    "ilce": "EĞİL",
+    "file_name": "tr-diyarbakir-egil-2026.json"
+  },
+  "diyarbakir_ergani": {
+    "district_id": "9404",
+    "sehir": "DİYARBAKIR",
+    "ilce": "ERGANİ",
+    "file_name": "tr-diyarbakir-ergani-2026.json"
+  },
+  "diyarbakir_hani": {
+    "district_id": "9405",
+    "sehir": "DİYARBAKIR",
+    "ilce": "HANİ",
+    "file_name": "tr-diyarbakir-hani-2026.json"
+  },
+  "diyarbakir_hazro": {
+    "district_id": "9406",
+    "sehir": "DİYARBAKIR",
+    "ilce": "HAZRO",
+    "file_name": "tr-diyarbakir-hazro-2026.json"
+  },
+  "diyarbakir_kocakoy": {
+    "district_id": "9407",
+    "sehir": "DİYARBAKIR",
+    "ilce": "KOCAKÖY",
+    "file_name": "tr-diyarbakir-kocakoy-2026.json"
+  },
+  "diyarbakir_kulp": {
+    "district_id": "9408",
+    "sehir": "DİYARBAKIR",
+    "ilce": "KULP",
+    "file_name": "tr-diyarbakir-kulp-2026.json"
+  },
+  "diyarbakir_lice": {
+    "district_id": "9409",
+    "sehir": "DİYARBAKIR",
+    "ilce": "LİCE",
+    "file_name": "tr-diyarbakir-lice-2026.json"
+  },
+  "diyarbakir_silvan": {
+    "district_id": "9410",
+    "sehir": "DİYARBAKIR",
+    "ilce": "SİLVAN",
+    "file_name": "tr-diyarbakir-silvan-2026.json"
+  },
+  "duzce_akcakoca": {
+    "district_id": "9411",
+    "sehir": "DÜZCE",
+    "ilce": "AKÇAKOCA",
+    "file_name": "tr-duzce-akcakoca-2026.json"
+  },
+  "duzce_cilimli": {
+    "district_id": "9412",
+    "sehir": "DÜZCE",
+    "ilce": "ÇİLİMLİ",
+    "file_name": "tr-duzce-cilimli-2026.json"
+  },
+  "duzce_cumayeri": {
+    "district_id": "9413",
+    "sehir": "DÜZCE",
+    "ilce": "CUMAYERİ",
+    "file_name": "tr-duzce-cumayeri-2026.json"
+  },
+  "duzce_duzce": {
+    "district_id": "9414",
+    "sehir": "DÜZCE",
+    "ilce": "DÜZCE",
+    "file_name": "tr-duzce-duzce-2026.json"
+  },
+  "duzce_golyaka": {
+    "district_id": "9415",
+    "sehir": "DÜZCE",
+    "ilce": "GÖLYAKA",
+    "file_name": "tr-duzce-golyaka-2026.json"
+  },
+  "duzce_gumusova": {
+    "district_id": "9416",
+    "sehir": "DÜZCE",
+    "ilce": "GÜMÜŞOVA",
+    "file_name": "tr-duzce-gumusova-2026.json"
+  },
+  "duzce_kaynasli": {
+    "district_id": "9417",
+    "sehir": "DÜZCE",
+    "ilce": "KAYNAŞLI",
+    "file_name": "tr-duzce-kaynasli-2026.json"
+  },
+  "duzce_yigilca": {
+    "district_id": "9418",
+    "sehir": "DÜZCE",
+    "ilce": "YIĞILCA",
+    "file_name": "tr-duzce-yigilca-2026.json"
+  },
+  "edirne_edirne": {
+    "district_id": "9419",
+    "sehir": "EDİRNE",
+    "ilce": "EDİRNE",
+    "file_name": "tr-edirne-edirne-2026.json"
+  },
+  "edirne_enez": {
+    "district_id": "9420",
+    "sehir": "EDİRNE",
+    "ilce": "ENEZ",
+    "file_name": "tr-edirne-enez-2026.json"
+  },
+  "edirne_havsa": {
+    "district_id": "9421",
+    "sehir": "EDİRNE",
+    "ilce": "HAVSA",
+    "file_name": "tr-edirne-havsa-2026.json"
+  },
+  "edirne_ipsala": {
+    "district_id": "9422",
+    "sehir": "EDİRNE",
+    "ilce": "İPSALA",
+    "file_name": "tr-edirne-ipsala-2026.json"
+  },
+  "edirne_kesan": {
+    "district_id": "9423",
+    "sehir": "EDİRNE",
+    "ilce": "KEŞAN",
+    "file_name": "tr-edirne-kesan-2026.json"
+  },
+  "edirne_lalapasa": {
+    "district_id": "9424",
+    "sehir": "EDİRNE",
+    "ilce": "LALAPAŞA",
+    "file_name": "tr-edirne-lalapasa-2026.json"
+  },
+  "edirne_meric": {
+    "district_id": "9425",
+    "sehir": "EDİRNE",
+    "ilce": "MERİÇ",
+    "file_name": "tr-edirne-meric-2026.json"
+  },
+  "edirne_suloglu": {
+    "district_id": "9426",
+    "sehir": "EDİRNE",
+    "ilce": "SÜLOĞLU",
+    "file_name": "tr-edirne-suloglu-2026.json"
+  },
+  "edirne_uzunkopru": {
+    "district_id": "9427",
+    "sehir": "EDİRNE",
+    "ilce": "UZUNKÖPRÜ",
+    "file_name": "tr-edirne-uzunkopru-2026.json"
+  },
+  "elazig_agin": {
+    "district_id": "9428",
+    "sehir": "ELAZIĞ",
+    "ilce": "AĞIN",
+    "file_name": "tr-elazig-agin-2026.json"
+  },
+  "elazig_alacakaya": {
+    "district_id": "9429",
+    "sehir": "ELAZIĞ",
+    "ilce": "ALACAKAYA",
+    "file_name": "tr-elazig-alacakaya-2026.json"
+  },
+  "elazig_aricak": {
+    "district_id": "9430",
+    "sehir": "ELAZIĞ",
+    "ilce": "ARICAK",
+    "file_name": "tr-elazig-aricak-2026.json"
+  },
+  "elazig_baskil": {
+    "district_id": "9431",
+    "sehir": "ELAZIĞ",
+    "ilce": "BASKİL",
+    "file_name": "tr-elazig-baskil-2026.json"
+  },
+  "elazig_elazig": {
+    "district_id": "9432",
+    "sehir": "ELAZIĞ",
+    "ilce": "ELAZIĞ",
+    "file_name": "tr-elazig-elazig-2026.json"
+  },
+  "elazig_karakocan": {
+    "district_id": "9433",
+    "sehir": "ELAZIĞ",
+    "ilce": "KARAKOÇAN",
+    "file_name": "tr-elazig-karakocan-2026.json"
+  },
+  "elazig_keban": {
+    "district_id": "9434",
+    "sehir": "ELAZIĞ",
+    "ilce": "KEBAN",
+    "file_name": "tr-elazig-keban-2026.json"
+  },
+  "elazig_kovancilar": {
+    "district_id": "9435",
+    "sehir": "ELAZIĞ",
+    "ilce": "KOVANCILAR",
+    "file_name": "tr-elazig-kovancilar-2026.json"
+  },
+  "elazig_maden": {
+    "district_id": "9436",
+    "sehir": "ELAZIĞ",
+    "ilce": "MADEN",
+    "file_name": "tr-elazig-maden-2026.json"
+  },
+  "elazig_palu": {
+    "district_id": "9437",
+    "sehir": "ELAZIĞ",
+    "ilce": "PALU",
+    "file_name": "tr-elazig-palu-2026.json"
+  },
+  "elazig_sivrice": {
+    "district_id": "9438",
+    "sehir": "ELAZIĞ",
+    "ilce": "SİVRİCE",
+    "file_name": "tr-elazig-sivrice-2026.json"
+  },
+  "erzincan_cayirli": {
+    "district_id": "9439",
+    "sehir": "ERZİNCAN",
+    "ilce": "ÇAYIRLI",
+    "file_name": "tr-erzincan-cayirli-2026.json"
+  },
+  "erzincan_erzincan": {
+    "district_id": "9440",
+    "sehir": "ERZİNCAN",
+    "ilce": "ERZİNCAN",
+    "file_name": "tr-erzincan-erzincan-2026.json"
+  },
+  "erzincan_ilic": {
+    "district_id": "9441",
+    "sehir": "ERZİNCAN",
+    "ilce": "İLİÇ",
+    "file_name": "tr-erzincan-ilic-2026.json"
+  },
+  "erzincan_kemah": {
+    "district_id": "9442",
+    "sehir": "ERZİNCAN",
+    "ilce": "KEMAH",
+    "file_name": "tr-erzincan-kemah-2026.json"
+  },
+  "erzincan_kemaliye": {
+    "district_id": "9443",
+    "sehir": "ERZİNCAN",
+    "ilce": "KEMALİYE",
+    "file_name": "tr-erzincan-kemaliye-2026.json"
+  },
+  "erzincan_otlukbeli": {
+    "district_id": "9444",
+    "sehir": "ERZİNCAN",
+    "ilce": "OTLUKBELİ",
+    "file_name": "tr-erzincan-otlukbeli-2026.json"
+  },
+  "erzincan_refahiye": {
+    "district_id": "9445",
+    "sehir": "ERZİNCAN",
+    "ilce": "REFAHİYE",
+    "file_name": "tr-erzincan-refahiye-2026.json"
+  },
+  "erzincan_tercan": {
+    "district_id": "9446",
+    "sehir": "ERZİNCAN",
+    "ilce": "TERCAN",
+    "file_name": "tr-erzincan-tercan-2026.json"
+  },
+  "erzincan_uzumlu": {
+    "district_id": "9447",
+    "sehir": "ERZİNCAN",
+    "ilce": "ÜZÜMLÜ",
+    "file_name": "tr-erzincan-uzumlu-2026.json"
+  },
+  "erzurum_askale": {
+    "district_id": "9448",
+    "sehir": "ERZURUM",
+    "ilce": "AŞKALE",
+    "file_name": "tr-erzurum-askale-2026.json"
+  },
+  "erzurum_aziziye": {
+    "district_id": "9449",
+    "sehir": "ERZURUM",
+    "ilce": "AZİZİYE",
+    "file_name": "tr-erzurum-aziziye-2026.json"
+  },
+  "erzurum_cat": {
+    "district_id": "9450",
+    "sehir": "ERZURUM",
+    "ilce": "ÇAT",
+    "file_name": "tr-erzurum-cat-2026.json"
+  },
+  "erzurum_erzurum": {
+    "district_id": "9451",
+    "sehir": "ERZURUM",
+    "ilce": "ERZURUM",
+    "file_name": "tr-erzurum-erzurum-2026.json"
+  },
+  "erzurum_hinis": {
+    "district_id": "9452",
+    "sehir": "ERZURUM",
+    "ilce": "HINIS",
+    "file_name": "tr-erzurum-hinis-2026.json"
+  },
+  "erzurum_horasan": {
+    "district_id": "9453",
+    "sehir": "ERZURUM",
+    "ilce": "HORASAN",
+    "file_name": "tr-erzurum-horasan-2026.json"
+  },
+  "erzurum_ispir": {
+    "district_id": "9454",
+    "sehir": "ERZURUM",
+    "ilce": "İSPİR",
+    "file_name": "tr-erzurum-ispir-2026.json"
+  },
+  "erzurum_karacoban": {
+    "district_id": "9455",
+    "sehir": "ERZURUM",
+    "ilce": "KARAÇOBAN",
+    "file_name": "tr-erzurum-karacoban-2026.json"
+  },
+  "erzurum_karayazi": {
+    "district_id": "9456",
+    "sehir": "ERZURUM",
+    "ilce": "KARAYAZI",
+    "file_name": "tr-erzurum-karayazi-2026.json"
+  },
+  "erzurum_koprukoy": {
+    "district_id": "9457",
+    "sehir": "ERZURUM",
+    "ilce": "KÖPRÜKÖY",
+    "file_name": "tr-erzurum-koprukoy-2026.json"
+  },
+  "erzurum_narman": {
+    "district_id": "9458",
+    "sehir": "ERZURUM",
+    "ilce": "NARMAN",
+    "file_name": "tr-erzurum-narman-2026.json"
+  },
+  "erzurum_oltu": {
+    "district_id": "9459",
+    "sehir": "ERZURUM",
+    "ilce": "OLTU",
+    "file_name": "tr-erzurum-oltu-2026.json"
+  },
+  "erzurum_olur": {
+    "district_id": "9460",
+    "sehir": "ERZURUM",
+    "ilce": "OLUR",
+    "file_name": "tr-erzurum-olur-2026.json"
+  },
+  "erzurum_pasinler": {
+    "district_id": "9461",
+    "sehir": "ERZURUM",
+    "ilce": "PASİNLER",
+    "file_name": "tr-erzurum-pasinler-2026.json"
+  },
+  "erzurum_pazaryolu": {
+    "district_id": "9462",
+    "sehir": "ERZURUM",
+    "ilce": "PAZARYOLU",
+    "file_name": "tr-erzurum-pazaryolu-2026.json"
+  },
+  "erzurum_senkaya": {
+    "district_id": "9463",
+    "sehir": "ERZURUM",
+    "ilce": "ŞENKAYA",
+    "file_name": "tr-erzurum-senkaya-2026.json"
+  },
+  "erzurum_tekman": {
+    "district_id": "9464",
+    "sehir": "ERZURUM",
+    "ilce": "TEKMAN",
+    "file_name": "tr-erzurum-tekman-2026.json"
+  },
+  "erzurum_tortum": {
+    "district_id": "9465",
+    "sehir": "ERZURUM",
+    "ilce": "TORTUM",
+    "file_name": "tr-erzurum-tortum-2026.json"
+  },
+  "erzurum_uzundere": {
+    "district_id": "9466",
+    "sehir": "ERZURUM",
+    "ilce": "UZUNDERE",
+    "file_name": "tr-erzurum-uzundere-2026.json"
+  },
+  "eskisehir_alpu": {
+    "district_id": "9467",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "ALPU",
+    "file_name": "tr-eskisehir-alpu-2026.json"
+  },
+  "eskisehir_beylikova": {
+    "district_id": "9468",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "BEYLİKOVA",
+    "file_name": "tr-eskisehir-beylikova-2026.json"
+  },
+  "eskisehir_cifteler": {
+    "district_id": "9469",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "ÇİFTELER",
+    "file_name": "tr-eskisehir-cifteler-2026.json"
+  },
+  "eskisehir_eskisehir": {
+    "district_id": "9470",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "ESKİŞEHİR",
+    "file_name": "tr-eskisehir-eskisehir-2026.json"
+  },
+  "eskisehir_gunyuzu": {
+    "district_id": "9471",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "GÜNYÜZÜ",
+    "file_name": "tr-eskisehir-gunyuzu-2026.json"
+  },
+  "eskisehir_han": {
+    "district_id": "9472",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "HAN",
+    "file_name": "tr-eskisehir-han-2026.json"
+  },
+  "eskisehir_inonu": {
+    "district_id": "9473",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "İNÖNÜ",
+    "file_name": "tr-eskisehir-inonu-2026.json"
+  },
+  "eskisehir_mahmudiye": {
+    "district_id": "9474",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "MAHMUDİYE",
+    "file_name": "tr-eskisehir-mahmudiye-2026.json"
+  },
+  "eskisehir_mihalgazi": {
+    "district_id": "33292",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "MİHALGAZİ",
+    "file_name": "tr-eskisehir-mihalgazi-2026.json"
+  },
+  "eskisehir_mihaliccik": {
+    "district_id": "9475",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "MİHALIÇÇIK",
+    "file_name": "tr-eskisehir-mihaliccik-2026.json"
+  },
+  "eskisehir_saricakaya": {
+    "district_id": "17919",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "SARICAKAYA",
+    "file_name": "tr-eskisehir-saricakaya-2026.json"
+  },
+  "eskisehir_seyitgazi": {
+    "district_id": "9476",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "SEYİTGAZİ",
+    "file_name": "tr-eskisehir-seyitgazi-2026.json"
+  },
+  "eskisehir_sivrihisar": {
+    "district_id": "9477",
+    "sehir": "ESKİŞEHİR",
+    "ilce": "SİVRİHİSAR",
+    "file_name": "tr-eskisehir-sivrihisar-2026.json"
+  },
+  "gaziantep_araban": {
+    "district_id": "9478",
+    "sehir": "GAZİANTEP",
+    "ilce": "ARABAN",
+    "file_name": "tr-gaziantep-araban-2026.json"
+  },
+  "gaziantep_gaziantep": {
+    "district_id": "9479",
+    "sehir": "GAZİANTEP",
+    "ilce": "GAZİANTEP",
+    "file_name": "tr-gaziantep-gaziantep-2026.json"
+  },
+  "gaziantep_islahiye": {
+    "district_id": "9480",
+    "sehir": "GAZİANTEP",
+    "ilce": "İSLAHİYE",
+    "file_name": "tr-gaziantep-islahiye-2026.json"
+  },
+  "gaziantep_karkamis": {
+    "district_id": "9481",
+    "sehir": "GAZİANTEP",
+    "ilce": "KARKAMIŞ",
+    "file_name": "tr-gaziantep-karkamis-2026.json"
+  },
+  "gaziantep_nizip": {
+    "district_id": "9482",
+    "sehir": "GAZİANTEP",
+    "ilce": "NİZİP",
+    "file_name": "tr-gaziantep-nizip-2026.json"
+  },
+  "gaziantep_nurdagi": {
+    "district_id": "9483",
+    "sehir": "GAZİANTEP",
+    "ilce": "NURDAĞI",
+    "file_name": "tr-gaziantep-nurdagi-2026.json"
+  },
+  "gaziantep_oguzeli": {
+    "district_id": "9484",
+    "sehir": "GAZİANTEP",
+    "ilce": "OĞUZELİ",
+    "file_name": "tr-gaziantep-oguzeli-2026.json"
+  },
+  "gaziantep_yavuzeli": {
+    "district_id": "9485",
+    "sehir": "GAZİANTEP",
+    "ilce": "YAVUZELİ",
+    "file_name": "tr-gaziantep-yavuzeli-2026.json"
+  },
+  "gumushane_gumushane": {
+    "district_id": "9501",
+    "sehir": "GÜMÜŞHANE",
+    "ilce": "GÜMÜŞHANE",
+    "file_name": "tr-gumushane-gumushane-2026.json"
+  },
+  "gumushane_kelkit": {
+    "district_id": "16746",
+    "sehir": "GÜMÜŞHANE",
+    "ilce": "KELKİT",
+    "file_name": "tr-gumushane-kelkit-2026.json"
+  },
+  "gumushane_kose": {
+    "district_id": "9502",
+    "sehir": "GÜMÜŞHANE",
+    "ilce": "KÖSE",
+    "file_name": "tr-gumushane-kose-2026.json"
+  },
+  "gumushane_kurtun": {
+    "district_id": "9503",
+    "sehir": "GÜMÜŞHANE",
+    "ilce": "KÜRTÜN",
+    "file_name": "tr-gumushane-kurtun-2026.json"
+  },
+  "gumushane_siran": {
+    "district_id": "9504",
+    "sehir": "GÜMÜŞHANE",
+    "ilce": "ŞİRAN",
+    "file_name": "tr-gumushane-siran-2026.json"
+  },
+  "gumushane_torul": {
+    "district_id": "9505",
+    "sehir": "GÜMÜŞHANE",
+    "ilce": "TORUL",
+    "file_name": "tr-gumushane-torul-2026.json"
+  },
+  "hakkari_cukurca": {
+    "district_id": "9506",
+    "sehir": "HAKKARİ",
+    "ilce": "ÇUKURCA",
+    "file_name": "tr-hakkari-cukurca-2026.json"
+  },
+  "hakkari_derecik": {
+    "district_id": "20067",
+    "sehir": "HAKKARİ",
+    "ilce": "DERECİK",
+    "file_name": "tr-hakkari-derecik-2026.json"
+  },
+  "hakkari_hakkari": {
+    "district_id": "9507",
+    "sehir": "HAKKARİ",
+    "ilce": "HAKKARİ",
+    "file_name": "tr-hakkari-hakkari-2026.json"
+  },
+  "hakkari_semdinli": {
+    "district_id": "9508",
+    "sehir": "HAKKARİ",
+    "ilce": "ŞEMDİNLİ",
+    "file_name": "tr-hakkari-semdinli-2026.json"
+  },
+  "hakkari_yuksekova": {
+    "district_id": "9509",
+    "sehir": "HAKKARİ",
+    "ilce": "YÜKSEKOVA",
+    "file_name": "tr-hakkari-yuksekova-2026.json"
+  },
+  "hatay_altinozu": {
+    "district_id": "9510",
+    "sehir": "HATAY",
+    "ilce": "ALTINÖZÜ",
+    "file_name": "tr-hatay-altinozu-2026.json"
+  },
+  "hatay_arsuz": {
+    "district_id": "9515",
+    "sehir": "HATAY",
+    "ilce": "ARSUZ",
+    "file_name": "tr-hatay-arsuz-2026.json"
+  },
+  "hatay_belen": {
+    "district_id": "9511",
+    "sehir": "HATAY",
+    "ilce": "BELEN",
+    "file_name": "tr-hatay-belen-2026.json"
+  },
+  "hatay_dortyol": {
+    "district_id": "9512",
+    "sehir": "HATAY",
+    "ilce": "DÖRTYOL",
+    "file_name": "tr-hatay-dortyol-2026.json"
+  },
+  "hatay_erzin": {
+    "district_id": "9513",
+    "sehir": "HATAY",
+    "ilce": "ERZİN",
+    "file_name": "tr-hatay-erzin-2026.json"
+  },
+  "hatay_hassa": {
+    "district_id": "9514",
+    "sehir": "HATAY",
+    "ilce": "HASSA",
+    "file_name": "tr-hatay-hassa-2026.json"
+  },
+  "hatay_hatay": {
+    "district_id": "20089",
+    "sehir": "HATAY",
+    "ilce": "HATAY",
+    "file_name": "tr-hatay-hatay-2026.json"
+  },
+  "hatay_iskenderun": {
+    "district_id": "9516",
+    "sehir": "HATAY",
+    "ilce": "İSKENDERUN",
+    "file_name": "tr-hatay-iskenderun-2026.json"
+  },
+  "hatay_kirikhan": {
+    "district_id": "9517",
+    "sehir": "HATAY",
+    "ilce": "KIRIKHAN",
+    "file_name": "tr-hatay-kirikhan-2026.json"
+  },
+  "hatay_kumlu": {
+    "district_id": "9518",
+    "sehir": "HATAY",
+    "ilce": "KUMLU",
+    "file_name": "tr-hatay-kumlu-2026.json"
+  },
+  "hatay_payas": {
+    "district_id": "17810",
+    "sehir": "HATAY",
+    "ilce": "PAYAS",
+    "file_name": "tr-hatay-payas-2026.json"
+  },
+  "hatay_reyhanli": {
+    "district_id": "9519",
+    "sehir": "HATAY",
+    "ilce": "REYHANLI",
+    "file_name": "tr-hatay-reyhanli-2026.json"
+  },
+  "hatay_samandag": {
+    "district_id": "9520",
+    "sehir": "HATAY",
+    "ilce": "SAMANDAĞ",
+    "file_name": "tr-hatay-samandag-2026.json"
+  },
+  "hatay_yayladagi": {
+    "district_id": "16730",
+    "sehir": "HATAY",
+    "ilce": "YAYLADAĞI",
+    "file_name": "tr-hatay-yayladagi-2026.json"
+  },
+  "igdir_aralik": {
+    "district_id": "9521",
+    "sehir": "IĞDIR",
+    "ilce": "ARALIK",
+    "file_name": "tr-igdir-aralik-2026.json"
+  },
+  "igdir_igdir": {
+    "district_id": "9522",
+    "sehir": "IĞDIR",
+    "ilce": "IĞDIR",
+    "file_name": "tr-igdir-igdir-2026.json"
+  },
+  "igdir_karakoyunlu": {
+    "district_id": "9523",
+    "sehir": "IĞDIR",
+    "ilce": "KARAKOYUNLU",
+    "file_name": "tr-igdir-karakoyunlu-2026.json"
+  },
+  "igdir_tuzluca": {
+    "district_id": "9524",
+    "sehir": "IĞDIR",
+    "ilce": "TUZLUCA",
+    "file_name": "tr-igdir-tuzluca-2026.json"
+  },
+  "isparta_aksu-i": {
+    "district_id": "9525",
+    "sehir": "ISPARTA",
+    "ilce": "AKSU (I)",
+    "file_name": "tr-isparta-aksu-i-2026.json"
+  },
+  "isparta_atabey": {
+    "district_id": "17891",
+    "sehir": "ISPARTA",
+    "ilce": "ATABEY",
+    "file_name": "tr-isparta-atabey-2026.json"
+  },
+  "isparta_egirdir": {
+    "district_id": "9526",
+    "sehir": "ISPARTA",
+    "ilce": "EĞİRDİR",
+    "file_name": "tr-isparta-egirdir-2026.json"
+  },
+  "isparta_gelendost": {
+    "district_id": "9527",
+    "sehir": "ISPARTA",
+    "ilce": "GELENDOST",
+    "file_name": "tr-isparta-gelendost-2026.json"
+  },
+  "isparta_gonen": {
+    "district_id": "17892",
+    "sehir": "ISPARTA",
+    "ilce": "GÖNEN",
+    "file_name": "tr-isparta-gonen-2026.json"
+  },
+  "isparta_isparta": {
+    "district_id": "9528",
+    "sehir": "ISPARTA",
+    "ilce": "ISPARTA",
+    "file_name": "tr-isparta-isparta-2026.json"
+  },
+  "isparta_keciborlu": {
+    "district_id": "9529",
+    "sehir": "ISPARTA",
+    "ilce": "KEÇİBORLU",
+    "file_name": "tr-isparta-keciborlu-2026.json"
+  },
+  "isparta_sarki-karaagac": {
+    "district_id": "9530",
+    "sehir": "ISPARTA",
+    "ilce": "ŞARKİ KARAAĞAÇ",
+    "file_name": "tr-isparta-sarki-karaagac-2026.json"
+  },
+  "isparta_senirkent": {
+    "district_id": "17816",
+    "sehir": "ISPARTA",
+    "ilce": "SENİRKENT",
+    "file_name": "tr-isparta-senirkent-2026.json"
+  },
+  "isparta_sutculer": {
+    "district_id": "9531",
+    "sehir": "ISPARTA",
+    "ilce": "SÜTCÜLER",
+    "file_name": "tr-isparta-sutculer-2026.json"
+  },
+  "isparta_uluborlu": {
+    "district_id": "9532",
+    "sehir": "ISPARTA",
+    "ilce": "ULUBORLU",
+    "file_name": "tr-isparta-uluborlu-2026.json"
+  },
+  "isparta_yalvac": {
+    "district_id": "9533",
+    "sehir": "ISPARTA",
+    "ilce": "YALVAÇ",
+    "file_name": "tr-isparta-yalvac-2026.json"
+  },
+  "isparta_yenisar-bademli": {
+    "district_id": "9534",
+    "sehir": "ISPARTA",
+    "ilce": "YENİSAR BADEMLİ",
+    "file_name": "tr-isparta-yenisar-bademli-2026.json"
+  },
+  "istanbul_arnavutkoy": {
+    "district_id": "9535",
+    "sehir": "İSTANBUL",
+    "ilce": "ARNAVUTKOY",
+    "file_name": "tr-istanbul-arnavutkoy-2026.json"
+  },
+  "istanbul_avcilar": {
+    "district_id": "17865",
+    "sehir": "İSTANBUL",
+    "ilce": "AVCILAR",
+    "file_name": "tr-istanbul-avcilar-2026.json"
+  },
+  "istanbul_basaksehir": {
+    "district_id": "17866",
+    "sehir": "İSTANBUL",
+    "ilce": "BAŞAKŞEHİR",
+    "file_name": "tr-istanbul-basaksehir-2026.json"
+  },
+  "istanbul_beylikduzu": {
+    "district_id": "9536",
+    "sehir": "İSTANBUL",
+    "ilce": "BEYLİKDÜZÜ",
+    "file_name": "tr-istanbul-beylikduzu-2026.json"
+  },
+  "istanbul_buyukcekmece": {
+    "district_id": "9537",
+    "sehir": "İSTANBUL",
+    "ilce": "BÜYÜKÇEKMECE",
+    "file_name": "tr-istanbul-buyukcekmece-2026.json"
+  },
+  "istanbul_catalca": {
+    "district_id": "9538",
+    "sehir": "İSTANBUL",
+    "ilce": "ÇATALCA",
+    "file_name": "tr-istanbul-catalca-2026.json"
+  },
+  "istanbul_cekmekoy": {
+    "district_id": "9539",
+    "sehir": "İSTANBUL",
+    "ilce": "ÇEKMEKÖY",
+    "file_name": "tr-istanbul-cekmekoy-2026.json"
+  },
+  "istanbul_esenyurt": {
+    "district_id": "9540",
+    "sehir": "İSTANBUL",
+    "ilce": "ESENYURT",
+    "file_name": "tr-istanbul-esenyurt-2026.json"
+  },
+  "istanbul_istanbul": {
+    "district_id": "9541",
+    "sehir": "İSTANBUL",
+    "ilce": "İSTANBUL",
+    "file_name": "tr-istanbul-istanbul-2026.json"
+  },
+  "istanbul_kartal": {
+    "district_id": "9542",
+    "sehir": "İSTANBUL",
+    "ilce": "KARTAL",
+    "file_name": "tr-istanbul-kartal-2026.json"
+  },
+  "istanbul_kucukcekmece": {
+    "district_id": "9543",
+    "sehir": "İSTANBUL",
+    "ilce": "KÜÇÜKÇEKMECE",
+    "file_name": "tr-istanbul-kucukcekmece-2026.json"
+  },
+  "istanbul_maltepe": {
+    "district_id": "9544",
+    "sehir": "İSTANBUL",
+    "ilce": "MALTEPE",
+    "file_name": "tr-istanbul-maltepe-2026.json"
+  },
+  "istanbul_pendik": {
+    "district_id": "9545",
+    "sehir": "İSTANBUL",
+    "ilce": "PENDİK",
+    "file_name": "tr-istanbul-pendik-2026.json"
+  },
+  "istanbul_sancaktepe": {
+    "district_id": "9546",
+    "sehir": "İSTANBUL",
+    "ilce": "SANCAKTEPE",
+    "file_name": "tr-istanbul-sancaktepe-2026.json"
+  },
+  "istanbul_sile": {
+    "district_id": "9547",
+    "sehir": "İSTANBUL",
+    "ilce": "ŞİLE",
+    "file_name": "tr-istanbul-sile-2026.json"
+  },
+  "istanbul_silivri": {
+    "district_id": "9548",
+    "sehir": "İSTANBUL",
+    "ilce": "SİLİVRİ",
+    "file_name": "tr-istanbul-silivri-2026.json"
+  },
+  "istanbul_sultanbeyli": {
+    "district_id": "9549",
+    "sehir": "İSTANBUL",
+    "ilce": "SULTANBEYLİ",
+    "file_name": "tr-istanbul-sultanbeyli-2026.json"
+  },
+  "istanbul_sultangazi": {
+    "district_id": "9550",
+    "sehir": "İSTANBUL",
+    "ilce": "SULTANGAZİ",
+    "file_name": "tr-istanbul-sultangazi-2026.json"
+  },
+  "istanbul_tuzla": {
+    "district_id": "9551",
+    "sehir": "İSTANBUL",
+    "ilce": "TUZLA",
+    "file_name": "tr-istanbul-tuzla-2026.json"
+  },
+  "izmir_aliaga": {
+    "district_id": "9552",
+    "sehir": "İZMİR",
+    "ilce": "ALİAĞA",
+    "file_name": "tr-izmir-aliaga-2026.json"
+  },
+  "izmir_bayindir": {
+    "district_id": "9553",
+    "sehir": "İZMİR",
+    "ilce": "BAYINDIR",
+    "file_name": "tr-izmir-bayindir-2026.json"
+  },
+  "izmir_bergama": {
+    "district_id": "9554",
+    "sehir": "İZMİR",
+    "ilce": "BERGAMA",
+    "file_name": "tr-izmir-bergama-2026.json"
+  },
+  "izmir_beydag": {
+    "district_id": "9555",
+    "sehir": "İZMİR",
+    "ilce": "BEYDAĞ",
+    "file_name": "tr-izmir-beydag-2026.json"
+  },
+  "izmir_cesme": {
+    "district_id": "9556",
+    "sehir": "İZMİR",
+    "ilce": "CEŞME",
+    "file_name": "tr-izmir-cesme-2026.json"
+  },
+  "izmir_dikili": {
+    "district_id": "9557",
+    "sehir": "İZMİR",
+    "ilce": "DİKİLİ",
+    "file_name": "tr-izmir-dikili-2026.json"
+  },
+  "izmir_foca": {
+    "district_id": "9558",
+    "sehir": "İZMİR",
+    "ilce": "FOÇA",
+    "file_name": "tr-izmir-foca-2026.json"
+  },
+  "izmir_guzelbahce": {
+    "district_id": "9559",
+    "sehir": "İZMİR",
+    "ilce": "GÜZELBAHÇE",
+    "file_name": "tr-izmir-guzelbahce-2026.json"
+  },
+  "izmir_izmir": {
+    "district_id": "9560",
+    "sehir": "İZMİR",
+    "ilce": "İZMİR",
+    "file_name": "tr-izmir-izmir-2026.json"
+  },
+  "izmir_karaburun": {
+    "district_id": "9561",
+    "sehir": "İZMİR",
+    "ilce": "KARABURUN",
+    "file_name": "tr-izmir-karaburun-2026.json"
+  },
+  "izmir_kemalpasa": {
+    "district_id": "9562",
+    "sehir": "İZMİR",
+    "ilce": "KEMALPAŞA",
+    "file_name": "tr-izmir-kemalpasa-2026.json"
+  },
+  "izmir_kinik": {
+    "district_id": "9563",
+    "sehir": "İZMİR",
+    "ilce": "KINIK",
+    "file_name": "tr-izmir-kinik-2026.json"
+  },
+  "izmir_kiraz": {
+    "district_id": "9564",
+    "sehir": "İZMİR",
+    "ilce": "KİRAZ",
+    "file_name": "tr-izmir-kiraz-2026.json"
+  },
+  "izmir_menderes": {
+    "district_id": "17868",
+    "sehir": "İZMİR",
+    "ilce": "MENDERES",
+    "file_name": "tr-izmir-menderes-2026.json"
+  },
+  "izmir_menemen": {
+    "district_id": "17869",
+    "sehir": "İZMİR",
+    "ilce": "MENEMEN",
+    "file_name": "tr-izmir-menemen-2026.json"
+  },
+  "izmir_odemis": {
+    "district_id": "9565",
+    "sehir": "İZMİR",
+    "ilce": "ÖDEMİŞ",
+    "file_name": "tr-izmir-odemis-2026.json"
+  },
+  "izmir_seferihisar": {
+    "district_id": "9566",
+    "sehir": "İZMİR",
+    "ilce": "SEFERIHİSAR",
+    "file_name": "tr-izmir-seferihisar-2026.json"
+  },
+  "izmir_selcuk": {
+    "district_id": "9567",
+    "sehir": "İZMİR",
+    "ilce": "SELÇUK",
+    "file_name": "tr-izmir-selcuk-2026.json"
+  },
+  "izmir_tire": {
+    "district_id": "9568",
+    "sehir": "İZMİR",
+    "ilce": "TİRE",
+    "file_name": "tr-izmir-tire-2026.json"
+  },
+  "izmir_torbali": {
+    "district_id": "9569",
+    "sehir": "İZMİR",
+    "ilce": "TORBALI",
+    "file_name": "tr-izmir-torbali-2026.json"
+  },
+  "izmir_urla": {
+    "district_id": "9570",
+    "sehir": "İZMİR",
+    "ilce": "URLA",
+    "file_name": "tr-izmir-urla-2026.json"
+  },
+  "giresun_alucra": {
+    "district_id": "9486",
+    "sehir": "GİRESUN",
+    "ilce": "ALUCRA",
+    "file_name": "tr-giresun-alucra-2026.json"
+  },
+  "giresun_bulancak": {
+    "district_id": "9487",
+    "sehir": "GİRESUN",
+    "ilce": "BULANCAK",
+    "file_name": "tr-giresun-bulancak-2026.json"
+  },
+  "giresun_camoluk": {
+    "district_id": "9488",
+    "sehir": "GİRESUN",
+    "ilce": "ÇAMOLUK",
+    "file_name": "tr-giresun-camoluk-2026.json"
+  },
+  "giresun_canakci": {
+    "district_id": "9489",
+    "sehir": "GİRESUN",
+    "ilce": "ÇANAKÇI",
+    "file_name": "tr-giresun-canakci-2026.json"
+  },
+  "giresun_dereli": {
+    "district_id": "9490",
+    "sehir": "GİRESUN",
+    "ilce": "DERELİ",
+    "file_name": "tr-giresun-dereli-2026.json"
+  },
+  "giresun_dogankent": {
+    "district_id": "9491",
+    "sehir": "GİRESUN",
+    "ilce": "DOĞANKENT",
+    "file_name": "tr-giresun-dogankent-2026.json"
+  },
+  "giresun_espiye": {
+    "district_id": "9492",
+    "sehir": "GİRESUN",
+    "ilce": "ESPİYE",
+    "file_name": "tr-giresun-espiye-2026.json"
+  },
+  "giresun_eynesil": {
+    "district_id": "9493",
+    "sehir": "GİRESUN",
+    "ilce": "EYNESİL",
+    "file_name": "tr-giresun-eynesil-2026.json"
+  },
+  "giresun_giresun": {
+    "district_id": "9494",
+    "sehir": "GİRESUN",
+    "ilce": "GİRESUN",
+    "file_name": "tr-giresun-giresun-2026.json"
+  },
+  "giresun_gorele": {
+    "district_id": "9495",
+    "sehir": "GİRESUN",
+    "ilce": "GÖRELE",
+    "file_name": "tr-giresun-gorele-2026.json"
+  },
+  "giresun_guce": {
+    "district_id": "9496",
+    "sehir": "GİRESUN",
+    "ilce": "GÜCE",
+    "file_name": "tr-giresun-guce-2026.json"
+  },
+  "giresun_kesap": {
+    "district_id": "9497",
+    "sehir": "GİRESUN",
+    "ilce": "KEŞAP",
+    "file_name": "tr-giresun-kesap-2026.json"
+  },
+  "giresun_piraziz": {
+    "district_id": "9498",
+    "sehir": "GİRESUN",
+    "ilce": "PİRAZİZ",
+    "file_name": "tr-giresun-piraziz-2026.json"
+  },
+  "giresun_sebinkarahisar": {
+    "district_id": "16706",
+    "sehir": "GİRESUN",
+    "ilce": "ŞEBİNKARAHİSAR",
+    "file_name": "tr-giresun-sebinkarahisar-2026.json"
+  },
+  "giresun_tirebolu": {
+    "district_id": "9499",
+    "sehir": "GİRESUN",
+    "ilce": "TİREBOLU",
+    "file_name": "tr-giresun-tirebolu-2026.json"
+  },
+  "giresun_yaglidere": {
+    "district_id": "9500",
+    "sehir": "GİRESUN",
+    "ilce": "YAĞLIDERE",
+    "file_name": "tr-giresun-yaglidere-2026.json"
+  },
+  "kahramanmaras_afsin": {
+    "district_id": "9571",
+    "sehir": "KAHRAMANMARAŞ",
+    "ilce": "AFŞİN",
+    "file_name": "tr-kahramanmaras-afsin-2026.json"
+  },
+  "kahramanmaras_andirin": {
+    "district_id": "9572",
+    "sehir": "KAHRAMANMARAŞ",
+    "ilce": "ANDIRIN",
+    "file_name": "tr-kahramanmaras-andirin-2026.json"
+  },
+  "kahramanmaras_caglayancerit": {
+    "district_id": "9573",
+    "sehir": "KAHRAMANMARAŞ",
+    "ilce": "ÇAĞLAYANCERİT",
+    "file_name": "tr-kahramanmaras-caglayancerit-2026.json"
+  },
+  "kahramanmaras_ekinozu": {
+    "district_id": "9574",
+    "sehir": "KAHRAMANMARAŞ",
+    "ilce": "EKİNÖZÜ",
+    "file_name": "tr-kahramanmaras-ekinozu-2026.json"
+  },
+  "kahramanmaras_elbistan": {
+    "district_id": "9575",
+    "sehir": "KAHRAMANMARAŞ",
+    "ilce": "ELBİSTAN",
+    "file_name": "tr-kahramanmaras-elbistan-2026.json"
+  },
+  "kahramanmaras_goksun": {
+    "district_id": "9576",
+    "sehir": "KAHRAMANMARAŞ",
+    "ilce": "GÖKSUN",
+    "file_name": "tr-kahramanmaras-goksun-2026.json"
+  },
+  "kahramanmaras_kahramanmaras": {
+    "district_id": "9577",
+    "sehir": "KAHRAMANMARAŞ",
+    "ilce": "KAHRAMANMARAŞ",
+    "file_name": "tr-kahramanmaras-kahramanmaras-2026.json"
+  },
+  "kahramanmaras_nurhak": {
+    "district_id": "9578",
+    "sehir": "KAHRAMANMARAŞ",
+    "ilce": "NURHAK",
+    "file_name": "tr-kahramanmaras-nurhak-2026.json"
+  },
+  "kahramanmaras_pazarcik": {
+    "district_id": "9579",
+    "sehir": "KAHRAMANMARAŞ",
+    "ilce": "PAZARCIK",
+    "file_name": "tr-kahramanmaras-pazarcik-2026.json"
+  },
+  "kahramanmaras_turkoglu": {
+    "district_id": "17908",
+    "sehir": "KAHRAMANMARAŞ",
+    "ilce": "TÜRKOĞLU",
+    "file_name": "tr-kahramanmaras-turkoglu-2026.json"
+  },
+  "karabuk_eflani": {
+    "district_id": "9580",
+    "sehir": "KARABÜK",
+    "ilce": "EFLANİ",
+    "file_name": "tr-karabuk-eflani-2026.json"
+  },
+  "karabuk_eskipazar": {
+    "district_id": "17890",
+    "sehir": "KARABÜK",
+    "ilce": "ESKİPAZAR",
+    "file_name": "tr-karabuk-eskipazar-2026.json"
+  },
+  "karabuk_karabuk": {
+    "district_id": "9581",
+    "sehir": "KARABÜK",
+    "ilce": "KARABÜK",
+    "file_name": "tr-karabuk-karabuk-2026.json"
+  },
+  "karabuk_ovacik-k": {
+    "district_id": "9582",
+    "sehir": "KARABÜK",
+    "ilce": "OVACIK (K)",
+    "file_name": "tr-karabuk-ovacik-k-2026.json"
+  },
+  "karabuk_yenice-k": {
+    "district_id": "9583",
+    "sehir": "KARABÜK",
+    "ilce": "YENİCE (K)",
+    "file_name": "tr-karabuk-yenice-k-2026.json"
+  },
+  "karaman_ayranci": {
+    "district_id": "9584",
+    "sehir": "KARAMAN",
+    "ilce": "AYRANCI",
+    "file_name": "tr-karaman-ayranci-2026.json"
+  },
+  "karaman_basyayla": {
+    "district_id": "9585",
+    "sehir": "KARAMAN",
+    "ilce": "BAŞYAYLA",
+    "file_name": "tr-karaman-basyayla-2026.json"
+  },
+  "karaman_ermenek": {
+    "district_id": "9586",
+    "sehir": "KARAMAN",
+    "ilce": "ERMENEK",
+    "file_name": "tr-karaman-ermenek-2026.json"
+  },
+  "karaman_karaman": {
+    "district_id": "9587",
+    "sehir": "KARAMAN",
+    "ilce": "KARAMAN",
+    "file_name": "tr-karaman-karaman-2026.json"
+  },
+  "karaman_kazimkarabekir": {
+    "district_id": "9588",
+    "sehir": "KARAMAN",
+    "ilce": "KAZIMKARABEKİR",
+    "file_name": "tr-karaman-kazimkarabekir-2026.json"
+  },
+  "karaman_sariveliler": {
+    "district_id": "9589",
+    "sehir": "KARAMAN",
+    "ilce": "SARIVELİLER",
+    "file_name": "tr-karaman-sariveliler-2026.json"
+  },
+  "kars_akyaka": {
+    "district_id": "9590",
+    "sehir": "KARS",
+    "ilce": "AKYAKA",
+    "file_name": "tr-kars-akyaka-2026.json"
+  },
+  "kars_arpacay": {
+    "district_id": "9591",
+    "sehir": "KARS",
+    "ilce": "ARPAÇAY",
+    "file_name": "tr-kars-arpacay-2026.json"
+  },
+  "kars_digor": {
+    "district_id": "9592",
+    "sehir": "KARS",
+    "ilce": "DİGOR",
+    "file_name": "tr-kars-digor-2026.json"
+  },
+  "kars_kagizman": {
+    "district_id": "9593",
+    "sehir": "KARS",
+    "ilce": "KAĞIZMAN",
+    "file_name": "tr-kars-kagizman-2026.json"
+  },
+  "kars_kars": {
+    "district_id": "9594",
+    "sehir": "KARS",
+    "ilce": "KARS",
+    "file_name": "tr-kars-kars-2026.json"
+  },
+  "kars_sarikamis": {
+    "district_id": "9595",
+    "sehir": "KARS",
+    "ilce": "SARIKAMIŞ",
+    "file_name": "tr-kars-sarikamis-2026.json"
+  },
+  "kars_selim": {
+    "district_id": "9596",
+    "sehir": "KARS",
+    "ilce": "SELİM",
+    "file_name": "tr-kars-selim-2026.json"
+  },
+  "kars_susuz": {
+    "district_id": "17880",
+    "sehir": "KARS",
+    "ilce": "SUSUZ",
+    "file_name": "tr-kars-susuz-2026.json"
+  },
+  "kastamonu_abana": {
+    "district_id": "9597",
+    "sehir": "KASTAMONU",
+    "ilce": "ABANA",
+    "file_name": "tr-kastamonu-abana-2026.json"
+  },
+  "kastamonu_agli": {
+    "district_id": "9598",
+    "sehir": "KASTAMONU",
+    "ilce": "AĞLI",
+    "file_name": "tr-kastamonu-agli-2026.json"
+  },
+  "kastamonu_arac": {
+    "district_id": "9599",
+    "sehir": "KASTAMONU",
+    "ilce": "ARAÇ",
+    "file_name": "tr-kastamonu-arac-2026.json"
+  },
+  "kastamonu_azdavay": {
+    "district_id": "9600",
+    "sehir": "KASTAMONU",
+    "ilce": "AZDAVAY",
+    "file_name": "tr-kastamonu-azdavay-2026.json"
+  },
+  "kastamonu_bozkurt-k": {
+    "district_id": "9601",
+    "sehir": "KASTAMONU",
+    "ilce": "BOZKURT (K)",
+    "file_name": "tr-kastamonu-bozkurt-k-2026.json"
+  },
+  "kastamonu_catalzeytin": {
+    "district_id": "9602",
+    "sehir": "KASTAMONU",
+    "ilce": "ÇATALZEYTİN",
+    "file_name": "tr-kastamonu-catalzeytin-2026.json"
+  },
+  "kastamonu_cide": {
+    "district_id": "9603",
+    "sehir": "KASTAMONU",
+    "ilce": "CİDE",
+    "file_name": "tr-kastamonu-cide-2026.json"
+  },
+  "kastamonu_daday": {
+    "district_id": "9604",
+    "sehir": "KASTAMONU",
+    "ilce": "DADAY",
+    "file_name": "tr-kastamonu-daday-2026.json"
+  },
+  "kastamonu_devrekani": {
+    "district_id": "17885",
+    "sehir": "KASTAMONU",
+    "ilce": "DEVREKANİ",
+    "file_name": "tr-kastamonu-devrekani-2026.json"
+  },
+  "kastamonu_doganyurt": {
+    "district_id": "9605",
+    "sehir": "KASTAMONU",
+    "ilce": "DOĞANYURT",
+    "file_name": "tr-kastamonu-doganyurt-2026.json"
+  },
+  "kastamonu_hanonu": {
+    "district_id": "9606",
+    "sehir": "KASTAMONU",
+    "ilce": "HANÖNÜ",
+    "file_name": "tr-kastamonu-hanonu-2026.json"
+  },
+  "kastamonu_ihsangazi": {
+    "district_id": "9607",
+    "sehir": "KASTAMONU",
+    "ilce": "İHSANGAZİ",
+    "file_name": "tr-kastamonu-ihsangazi-2026.json"
+  },
+  "kastamonu_inebolu": {
+    "district_id": "9608",
+    "sehir": "KASTAMONU",
+    "ilce": "İNEBOLU",
+    "file_name": "tr-kastamonu-inebolu-2026.json"
+  },
+  "kastamonu_kastamonu": {
+    "district_id": "9609",
+    "sehir": "KASTAMONU",
+    "ilce": "KASTAMONU",
+    "file_name": "tr-kastamonu-kastamonu-2026.json"
+  },
+  "kastamonu_kure": {
+    "district_id": "9610",
+    "sehir": "KASTAMONU",
+    "ilce": "KÜRE",
+    "file_name": "tr-kastamonu-kure-2026.json"
+  },
+  "kastamonu_pinarbasi-k": {
+    "district_id": "9611",
+    "sehir": "KASTAMONU",
+    "ilce": "PINARBAŞI (K)",
+    "file_name": "tr-kastamonu-pinarbasi-k-2026.json"
+  },
+  "kastamonu_senpazar": {
+    "district_id": "9612",
+    "sehir": "KASTAMONU",
+    "ilce": "ŞENPAZAR",
+    "file_name": "tr-kastamonu-senpazar-2026.json"
+  },
+  "kastamonu_seydiler": {
+    "district_id": "17886",
+    "sehir": "KASTAMONU",
+    "ilce": "SEYDİLER",
+    "file_name": "tr-kastamonu-seydiler-2026.json"
+  },
+  "kastamonu_taskopru": {
+    "district_id": "9613",
+    "sehir": "KASTAMONU",
+    "ilce": "TAŞKÖPRÜ",
+    "file_name": "tr-kastamonu-taskopru-2026.json"
+  },
+  "kastamonu_tosya": {
+    "district_id": "9614",
+    "sehir": "KASTAMONU",
+    "ilce": "TOSYA",
+    "file_name": "tr-kastamonu-tosya-2026.json"
+  },
+  "kayseri_akkisla": {
+    "district_id": "9615",
+    "sehir": "KAYSERİ",
+    "ilce": "AKKIŞLA",
+    "file_name": "tr-kayseri-akkisla-2026.json"
+  },
+  "kayseri_bunyan": {
+    "district_id": "9616",
+    "sehir": "KAYSERİ",
+    "ilce": "BÜNYAN",
+    "file_name": "tr-kayseri-bunyan-2026.json"
+  },
+  "kayseri_develi": {
+    "district_id": "9617",
+    "sehir": "KAYSERİ",
+    "ilce": "DEVELİ",
+    "file_name": "tr-kayseri-develi-2026.json"
+  },
+  "kayseri_felahiye": {
+    "district_id": "9618",
+    "sehir": "KAYSERİ",
+    "ilce": "FELAHİYE",
+    "file_name": "tr-kayseri-felahiye-2026.json"
+  },
+  "kayseri_incesu": {
+    "district_id": "9619",
+    "sehir": "KAYSERİ",
+    "ilce": "İNCESU",
+    "file_name": "tr-kayseri-incesu-2026.json"
+  },
+  "kayseri_kayseri": {
+    "district_id": "9620",
+    "sehir": "KAYSERİ",
+    "ilce": "KAYSERİ",
+    "file_name": "tr-kayseri-kayseri-2026.json"
+  },
+  "kayseri_ozvatan": {
+    "district_id": "9621",
+    "sehir": "KAYSERİ",
+    "ilce": "ÖZVATAN",
+    "file_name": "tr-kayseri-ozvatan-2026.json"
+  },
+  "kayseri_pinarbasi": {
+    "district_id": "9622",
+    "sehir": "KAYSERİ",
+    "ilce": "PINARBAŞI",
+    "file_name": "tr-kayseri-pinarbasi-2026.json"
+  },
+  "kayseri_sarioglan": {
+    "district_id": "9623",
+    "sehir": "KAYSERİ",
+    "ilce": "SARIOĞLAN",
+    "file_name": "tr-kayseri-sarioglan-2026.json"
+  },
+  "kayseri_sariz": {
+    "district_id": "9624",
+    "sehir": "KAYSERİ",
+    "ilce": "SARIZ",
+    "file_name": "tr-kayseri-sariz-2026.json"
+  },
+  "kayseri_tomarza": {
+    "district_id": "9625",
+    "sehir": "KAYSERİ",
+    "ilce": "TOMARZA",
+    "file_name": "tr-kayseri-tomarza-2026.json"
+  },
+  "kayseri_yahyali": {
+    "district_id": "9626",
+    "sehir": "KAYSERİ",
+    "ilce": "YAHYALI",
+    "file_name": "tr-kayseri-yahyali-2026.json"
+  },
+  "kayseri_yesilhisar": {
+    "district_id": "9627",
+    "sehir": "KAYSERİ",
+    "ilce": "YEŞİLHİSAR",
+    "file_name": "tr-kayseri-yesilhisar-2026.json"
+  },
+  "kilis_elbeyli": {
+    "district_id": "9628",
+    "sehir": "KİLİS",
+    "ilce": "ELBEYLİ",
+    "file_name": "tr-kilis-elbeyli-2026.json"
+  },
+  "kilis_kilis": {
+    "district_id": "9629",
+    "sehir": "KİLİS",
+    "ilce": "KİLİS",
+    "file_name": "tr-kilis-kilis-2026.json"
+  },
+  "kilis_musabeyli": {
+    "district_id": "9630",
+    "sehir": "KİLİS",
+    "ilce": "MUSABEYLİ",
+    "file_name": "tr-kilis-musabeyli-2026.json"
+  },
+  "kilis_polateli": {
+    "district_id": "17907",
+    "sehir": "KİLİS",
+    "ilce": "POLATELİ",
+    "file_name": "tr-kilis-polateli-2026.json"
+  },
+  "kirikkale_baliseyh": {
+    "district_id": "9631",
+    "sehir": "KIRIKKALE",
+    "ilce": "BALISEYH",
+    "file_name": "tr-kirikkale-baliseyh-2026.json"
+  },
+  "kirikkale_celebi": {
+    "district_id": "9632",
+    "sehir": "KIRIKKALE",
+    "ilce": "CELEBI",
+    "file_name": "tr-kirikkale-celebi-2026.json"
+  },
+  "kirikkale_delice": {
+    "district_id": "9633",
+    "sehir": "KIRIKKALE",
+    "ilce": "DELICE",
+    "file_name": "tr-kirikkale-delice-2026.json"
+  },
+  "kirikkale_karakecili": {
+    "district_id": "9634",
+    "sehir": "KIRIKKALE",
+    "ilce": "KARAKECILI",
+    "file_name": "tr-kirikkale-karakecili-2026.json"
+  },
+  "kirikkale_keskin": {
+    "district_id": "17897",
+    "sehir": "KIRIKKALE",
+    "ilce": "KESKİN",
+    "file_name": "tr-kirikkale-keskin-2026.json"
+  },
+  "kirikkale_kirikkale": {
+    "district_id": "9635",
+    "sehir": "KIRIKKALE",
+    "ilce": "KIRIKKALE",
+    "file_name": "tr-kirikkale-kirikkale-2026.json"
+  },
+  "kirikkale_sulakyurt": {
+    "district_id": "9636",
+    "sehir": "KIRIKKALE",
+    "ilce": "SULAKYURT",
+    "file_name": "tr-kirikkale-sulakyurt-2026.json"
+  },
+  "kirklareli_babaeski": {
+    "district_id": "17903",
+    "sehir": "KIRKLARELİ",
+    "ilce": "BABAESKİ",
+    "file_name": "tr-kirklareli-babaeski-2026.json"
+  },
+  "kirklareli_demirkoy": {
+    "district_id": "9637",
+    "sehir": "KIRKLARELİ",
+    "ilce": "DEMIRKOY",
+    "file_name": "tr-kirklareli-demirkoy-2026.json"
+  },
+  "kirklareli_kirklareli": {
+    "district_id": "9638",
+    "sehir": "KIRKLARELİ",
+    "ilce": "KIRKLARELİ",
+    "file_name": "tr-kirklareli-kirklareli-2026.json"
+  },
+  "kirklareli_luleburgaz": {
+    "district_id": "9639",
+    "sehir": "KIRKLARELİ",
+    "ilce": "LULEBURGAZ",
+    "file_name": "tr-kirklareli-luleburgaz-2026.json"
+  },
+  "kirklareli_pehlivankoy": {
+    "district_id": "9640",
+    "sehir": "KIRKLARELİ",
+    "ilce": "PEHLIVANKOY",
+    "file_name": "tr-kirklareli-pehlivankoy-2026.json"
+  },
+  "kirklareli_pinarhisar": {
+    "district_id": "9641",
+    "sehir": "KIRKLARELİ",
+    "ilce": "PINARHISAR",
+    "file_name": "tr-kirklareli-pinarhisar-2026.json"
+  },
+  "kirklareli_vize": {
+    "district_id": "9642",
+    "sehir": "KIRKLARELİ",
+    "ilce": "VIZE",
+    "file_name": "tr-kirklareli-vize-2026.json"
+  },
+  "kirsehir_akcakent": {
+    "district_id": "20039",
+    "sehir": "KIRŞEHİR",
+    "ilce": "AKÇAKENT",
+    "file_name": "tr-kirsehir-akcakent-2026.json"
+  },
+  "kirsehir_akpinar": {
+    "district_id": "9643",
+    "sehir": "KIRŞEHİR",
+    "ilce": "AKPINAR",
+    "file_name": "tr-kirsehir-akpinar-2026.json"
+  },
+  "kirsehir_cicekdagi": {
+    "district_id": "9644",
+    "sehir": "KIRŞEHİR",
+    "ilce": "CICEKDAGI",
+    "file_name": "tr-kirsehir-cicekdagi-2026.json"
+  },
+  "kirsehir_kaman": {
+    "district_id": "9645",
+    "sehir": "KIRŞEHİR",
+    "ilce": "KAMAN",
+    "file_name": "tr-kirsehir-kaman-2026.json"
+  },
+  "kirsehir_kirsehir": {
+    "district_id": "9646",
+    "sehir": "KIRŞEHİR",
+    "ilce": "KIRŞEHİR",
+    "file_name": "tr-kirsehir-kirsehir-2026.json"
+  },
+  "kirsehir_mucur": {
+    "district_id": "9647",
+    "sehir": "KIRŞEHİR",
+    "ilce": "MUCUR",
+    "file_name": "tr-kirsehir-mucur-2026.json"
+  },
+  "kocaeli_cayirova": {
+    "district_id": "9648",
+    "sehir": "KOCAELİ",
+    "ilce": "ÇAYIROVA",
+    "file_name": "tr-kocaeli-cayirova-2026.json"
+  },
+  "kocaeli_darica": {
+    "district_id": "9649",
+    "sehir": "KOCAELİ",
+    "ilce": "DARICA",
+    "file_name": "tr-kocaeli-darica-2026.json"
+  },
+  "kocaeli_dilovasi": {
+    "district_id": "9650",
+    "sehir": "KOCAELİ",
+    "ilce": "DİLOVASI",
+    "file_name": "tr-kocaeli-dilovasi-2026.json"
+  },
+  "kocaeli_gebze": {
+    "district_id": "9651",
+    "sehir": "KOCAELİ",
+    "ilce": "GEBZE",
+    "file_name": "tr-kocaeli-gebze-2026.json"
+  },
+  "kocaeli_kandira": {
+    "district_id": "9652",
+    "sehir": "KOCAELİ",
+    "ilce": "KANDIRA",
+    "file_name": "tr-kocaeli-kandira-2026.json"
+  },
+  "kocaeli_karamursel": {
+    "district_id": "9653",
+    "sehir": "KOCAELİ",
+    "ilce": "KARAMÜRSEL",
+    "file_name": "tr-kocaeli-karamursel-2026.json"
+  },
+  "kocaeli_kartepe": {
+    "district_id": "17902",
+    "sehir": "KOCAELİ",
+    "ilce": "KARTEPE",
+    "file_name": "tr-kocaeli-kartepe-2026.json"
+  },
+  "kocaeli_kocaeli": {
+    "district_id": "9654",
+    "sehir": "KOCAELİ",
+    "ilce": "KOCAELİ",
+    "file_name": "tr-kocaeli-kocaeli-2026.json"
+  },
+  "kocaeli_korfez": {
+    "district_id": "9655",
+    "sehir": "KOCAELİ",
+    "ilce": "KÖRFEZ",
+    "file_name": "tr-kocaeli-korfez-2026.json"
+  },
+  "konya_ahirli": {
+    "district_id": "9656",
+    "sehir": "KONYA",
+    "ilce": "AHIRLI",
+    "file_name": "tr-konya-ahirli-2026.json"
+  },
+  "konya_akoren": {
+    "district_id": "9657",
+    "sehir": "KONYA",
+    "ilce": "AKÖREN",
+    "file_name": "tr-konya-akoren-2026.json"
+  },
+  "konya_aksehir": {
+    "district_id": "9658",
+    "sehir": "KONYA",
+    "ilce": "AKŞEHİR",
+    "file_name": "tr-konya-aksehir-2026.json"
+  },
+  "konya_altinekin": {
+    "district_id": "9659",
+    "sehir": "KONYA",
+    "ilce": "ALTINEKİN",
+    "file_name": "tr-konya-altinekin-2026.json"
+  },
+  "konya_beysehir": {
+    "district_id": "9660",
+    "sehir": "KONYA",
+    "ilce": "BEYŞEHİR",
+    "file_name": "tr-konya-beysehir-2026.json"
+  },
+  "konya_bozkir": {
+    "district_id": "9661",
+    "sehir": "KONYA",
+    "ilce": "BOZKIR",
+    "file_name": "tr-konya-bozkir-2026.json"
+  },
+  "konya_celtik": {
+    "district_id": "9662",
+    "sehir": "KONYA",
+    "ilce": "ÇELTİK",
+    "file_name": "tr-konya-celtik-2026.json"
+  },
+  "konya_cihanbeyli": {
+    "district_id": "9663",
+    "sehir": "KONYA",
+    "ilce": "CİHANBEYLİ",
+    "file_name": "tr-konya-cihanbeyli-2026.json"
+  },
+  "konya_cumra": {
+    "district_id": "9664",
+    "sehir": "KONYA",
+    "ilce": "ÇUMRA",
+    "file_name": "tr-konya-cumra-2026.json"
+  },
+  "konya_derbent": {
+    "district_id": "9665",
+    "sehir": "KONYA",
+    "ilce": "DERBENT",
+    "file_name": "tr-konya-derbent-2026.json"
+  },
+  "konya_derebucak": {
+    "district_id": "9666",
+    "sehir": "KONYA",
+    "ilce": "DEREBUCAK",
+    "file_name": "tr-konya-derebucak-2026.json"
+  },
+  "konya_doganhisar": {
+    "district_id": "9667",
+    "sehir": "KONYA",
+    "ilce": "DOĞANHİSAR",
+    "file_name": "tr-konya-doganhisar-2026.json"
+  },
+  "konya_emirgazi": {
+    "district_id": "9668",
+    "sehir": "KONYA",
+    "ilce": "EMİRGAZİ",
+    "file_name": "tr-konya-emirgazi-2026.json"
+  },
+  "konya_eregli": {
+    "district_id": "9669",
+    "sehir": "KONYA",
+    "ilce": "EREĞLİ",
+    "file_name": "tr-konya-eregli-2026.json"
+  },
+  "konya_guneysinir": {
+    "district_id": "9670",
+    "sehir": "KONYA",
+    "ilce": "GÜNEYSINIR",
+    "file_name": "tr-konya-guneysinir-2026.json"
+  },
+  "konya_hadim": {
+    "district_id": "16704",
+    "sehir": "KONYA",
+    "ilce": "HADİM",
+    "file_name": "tr-konya-hadim-2026.json"
+  },
+  "konya_halkapinar": {
+    "district_id": "9671",
+    "sehir": "KONYA",
+    "ilce": "HALKAPINAR",
+    "file_name": "tr-konya-halkapinar-2026.json"
+  },
+  "konya_huyuk": {
+    "district_id": "9672",
+    "sehir": "KONYA",
+    "ilce": "HÜYÜK",
+    "file_name": "tr-konya-huyuk-2026.json"
+  },
+  "konya_ilgin": {
+    "district_id": "9673",
+    "sehir": "KONYA",
+    "ilce": "ILGIN",
+    "file_name": "tr-konya-ilgin-2026.json"
+  },
+  "konya_kadinhani": {
+    "district_id": "9674",
+    "sehir": "KONYA",
+    "ilce": "KADINHANI",
+    "file_name": "tr-konya-kadinhani-2026.json"
+  },
+  "konya_karapinar": {
+    "district_id": "9675",
+    "sehir": "KONYA",
+    "ilce": "KARAPINAR",
+    "file_name": "tr-konya-karapinar-2026.json"
+  },
+  "konya_karatay": {
+    "district_id": "17872",
+    "sehir": "KONYA",
+    "ilce": "KARATAY",
+    "file_name": "tr-konya-karatay-2026.json"
+  },
+  "konya_konya": {
+    "district_id": "9676",
+    "sehir": "KONYA",
+    "ilce": "KONYA",
+    "file_name": "tr-konya-konya-2026.json"
+  },
+  "konya_kulu": {
+    "district_id": "9677",
+    "sehir": "KONYA",
+    "ilce": "KULU",
+    "file_name": "tr-konya-kulu-2026.json"
+  },
+  "konya_meram": {
+    "district_id": "17870",
+    "sehir": "KONYA",
+    "ilce": "MERAM",
+    "file_name": "tr-konya-meram-2026.json"
+  },
+  "konya_sarayonu": {
+    "district_id": "17874",
+    "sehir": "KONYA",
+    "ilce": "SARAYÖNÜ",
+    "file_name": "tr-konya-sarayonu-2026.json"
+  },
+  "konya_selcuklu": {
+    "district_id": "17871",
+    "sehir": "KONYA",
+    "ilce": "SELÇUKLU",
+    "file_name": "tr-konya-selcuklu-2026.json"
+  },
+  "konya_seydisehir": {
+    "district_id": "9678",
+    "sehir": "KONYA",
+    "ilce": "SEYDİŞEHİR",
+    "file_name": "tr-konya-seydisehir-2026.json"
+  },
+  "konya_taskent": {
+    "district_id": "17873",
+    "sehir": "KONYA",
+    "ilce": "TAŞKENT",
+    "file_name": "tr-konya-taskent-2026.json"
+  },
+  "konya_tuzlukcu": {
+    "district_id": "9679",
+    "sehir": "KONYA",
+    "ilce": "TUZLUKÇU",
+    "file_name": "tr-konya-tuzlukcu-2026.json"
+  },
+  "konya_yalihuyuk": {
+    "district_id": "9680",
+    "sehir": "KONYA",
+    "ilce": "YALIHÜYÜK",
+    "file_name": "tr-konya-yalihuyuk-2026.json"
+  },
+  "konya_yunak": {
+    "district_id": "9681",
+    "sehir": "KONYA",
+    "ilce": "YUNAK",
+    "file_name": "tr-konya-yunak-2026.json"
+  },
+  "kutahya_altintas": {
+    "district_id": "9682",
+    "sehir": "KÜTAHYA",
+    "ilce": "ALTINTAŞ",
+    "file_name": "tr-kutahya-altintas-2026.json"
+  },
+  "kutahya_aslanapa": {
+    "district_id": "9683",
+    "sehir": "KÜTAHYA",
+    "ilce": "ASLANAPA",
+    "file_name": "tr-kutahya-aslanapa-2026.json"
+  },
+  "kutahya_cavdarhisar": {
+    "district_id": "9684",
+    "sehir": "KÜTAHYA",
+    "ilce": "ÇAVDARHİSAR",
+    "file_name": "tr-kutahya-cavdarhisar-2026.json"
+  },
+  "kutahya_domanic": {
+    "district_id": "9685",
+    "sehir": "KÜTAHYA",
+    "ilce": "DOMANİÇ",
+    "file_name": "tr-kutahya-domanic-2026.json"
+  },
+  "kutahya_dumlupinar": {
+    "district_id": "17906",
+    "sehir": "KÜTAHYA",
+    "ilce": "DUMLUPINAR",
+    "file_name": "tr-kutahya-dumlupinar-2026.json"
+  },
+  "kutahya_emet": {
+    "district_id": "9686",
+    "sehir": "KÜTAHYA",
+    "ilce": "EMET",
+    "file_name": "tr-kutahya-emet-2026.json"
+  },
+  "kutahya_gediz": {
+    "district_id": "9687",
+    "sehir": "KÜTAHYA",
+    "ilce": "GEDİZ",
+    "file_name": "tr-kutahya-gediz-2026.json"
+  },
+  "kutahya_hisarcik": {
+    "district_id": "9688",
+    "sehir": "KÜTAHYA",
+    "ilce": "HİSARCIK",
+    "file_name": "tr-kutahya-hisarcik-2026.json"
+  },
+  "kutahya_kutahya": {
+    "district_id": "9689",
+    "sehir": "KÜTAHYA",
+    "ilce": "KÜTAHYA",
+    "file_name": "tr-kutahya-kutahya-2026.json"
+  },
+  "kutahya_pazarlar": {
+    "district_id": "9690",
+    "sehir": "KÜTAHYA",
+    "ilce": "PAZARLAR",
+    "file_name": "tr-kutahya-pazarlar-2026.json"
+  },
+  "kutahya_saphane": {
+    "district_id": "9691",
+    "sehir": "KÜTAHYA",
+    "ilce": "ŞAPHANE",
+    "file_name": "tr-kutahya-saphane-2026.json"
+  },
+  "kutahya_simav": {
+    "district_id": "9692",
+    "sehir": "KÜTAHYA",
+    "ilce": "SİMAV",
+    "file_name": "tr-kutahya-simav-2026.json"
+  },
+  "kutahya_tavsanli": {
+    "district_id": "9693",
+    "sehir": "KÜTAHYA",
+    "ilce": "TAVŞANLI",
+    "file_name": "tr-kutahya-tavsanli-2026.json"
+  },
+  "malatya_akcadag": {
+    "district_id": "9694",
+    "sehir": "MALATYA",
+    "ilce": "AKÇADAĞ",
+    "file_name": "tr-malatya-akcadag-2026.json"
+  },
+  "malatya_arapgir": {
+    "district_id": "9695",
+    "sehir": "MALATYA",
+    "ilce": "ARAPGİR",
+    "file_name": "tr-malatya-arapgir-2026.json"
+  },
+  "malatya_arguvan": {
+    "district_id": "9696",
+    "sehir": "MALATYA",
+    "ilce": "ARGUVAN",
+    "file_name": "tr-malatya-arguvan-2026.json"
+  },
+  "malatya_darende": {
+    "district_id": "9697",
+    "sehir": "MALATYA",
+    "ilce": "DARENDE",
+    "file_name": "tr-malatya-darende-2026.json"
+  },
+  "malatya_dogansehir": {
+    "district_id": "9698",
+    "sehir": "MALATYA",
+    "ilce": "DOĞANŞEHİR",
+    "file_name": "tr-malatya-dogansehir-2026.json"
+  },
+  "malatya_doganyol": {
+    "district_id": "9699",
+    "sehir": "MALATYA",
+    "ilce": "DOĞANYOL",
+    "file_name": "tr-malatya-doganyol-2026.json"
+  },
+  "malatya_hekimhan": {
+    "district_id": "9700",
+    "sehir": "MALATYA",
+    "ilce": "HEKİMHAN",
+    "file_name": "tr-malatya-hekimhan-2026.json"
+  },
+  "malatya_kale-m": {
+    "district_id": "9701",
+    "sehir": "MALATYA",
+    "ilce": "KALE (M)",
+    "file_name": "tr-malatya-kale-m-2026.json"
+  },
+  "malatya_kuluncak": {
+    "district_id": "9702",
+    "sehir": "MALATYA",
+    "ilce": "KULUNCAK",
+    "file_name": "tr-malatya-kuluncak-2026.json"
+  },
+  "malatya_malatya": {
+    "district_id": "9703",
+    "sehir": "MALATYA",
+    "ilce": "MALATYA",
+    "file_name": "tr-malatya-malatya-2026.json"
+  },
+  "malatya_puturge": {
+    "district_id": "9704",
+    "sehir": "MALATYA",
+    "ilce": "PÜTÜRGE",
+    "file_name": "tr-malatya-puturge-2026.json"
+  },
+  "malatya_yazihan": {
+    "district_id": "9705",
+    "sehir": "MALATYA",
+    "ilce": "YAZIHAN",
+    "file_name": "tr-malatya-yazihan-2026.json"
+  },
+  "malatya_yesilyurt": {
+    "district_id": "9706",
+    "sehir": "MALATYA",
+    "ilce": "YEŞİLYURT",
+    "file_name": "tr-malatya-yesilyurt-2026.json"
+  },
+  "manisa_ahmetli": {
+    "district_id": "9707",
+    "sehir": "MANİSA",
+    "ilce": "AHMETLİ",
+    "file_name": "tr-manisa-ahmetli-2026.json"
+  },
+  "manisa_akhisar": {
+    "district_id": "9708",
+    "sehir": "MANİSA",
+    "ilce": "AKHİSAR",
+    "file_name": "tr-manisa-akhisar-2026.json"
+  },
+  "manisa_alasehir": {
+    "district_id": "9709",
+    "sehir": "MANİSA",
+    "ilce": "ALAŞEHİR",
+    "file_name": "tr-manisa-alasehir-2026.json"
+  },
+  "manisa_demirci": {
+    "district_id": "9710",
+    "sehir": "MANİSA",
+    "ilce": "DEMİRCİ",
+    "file_name": "tr-manisa-demirci-2026.json"
+  },
+  "manisa_golmarmara": {
+    "district_id": "9711",
+    "sehir": "MANİSA",
+    "ilce": "GÖLMARMARA",
+    "file_name": "tr-manisa-golmarmara-2026.json"
+  },
+  "manisa_gordes": {
+    "district_id": "9712",
+    "sehir": "MANİSA",
+    "ilce": "GÖRDES",
+    "file_name": "tr-manisa-gordes-2026.json"
+  },
+  "manisa_kirkagac": {
+    "district_id": "9713",
+    "sehir": "MANİSA",
+    "ilce": "KIRKAĞAÇ",
+    "file_name": "tr-manisa-kirkagac-2026.json"
+  },
+  "manisa_koprubasi": {
+    "district_id": "9714",
+    "sehir": "MANİSA",
+    "ilce": "KÖPRÜBAŞI",
+    "file_name": "tr-manisa-koprubasi-2026.json"
+  },
+  "manisa_kula": {
+    "district_id": "9715",
+    "sehir": "MANİSA",
+    "ilce": "KULA",
+    "file_name": "tr-manisa-kula-2026.json"
+  },
+  "manisa_manisa": {
+    "district_id": "9716",
+    "sehir": "MANİSA",
+    "ilce": "MANİSA",
+    "file_name": "tr-manisa-manisa-2026.json"
+  },
+  "manisa_salihli": {
+    "district_id": "9717",
+    "sehir": "MANİSA",
+    "ilce": "SALİHLİ",
+    "file_name": "tr-manisa-salihli-2026.json"
+  },
+  "manisa_sarigol": {
+    "district_id": "9718",
+    "sehir": "MANİSA",
+    "ilce": "SARIGÖL",
+    "file_name": "tr-manisa-sarigol-2026.json"
+  },
+  "manisa_saruhanli": {
+    "district_id": "9719",
+    "sehir": "MANİSA",
+    "ilce": "SARUHANLI",
+    "file_name": "tr-manisa-saruhanli-2026.json"
+  },
+  "manisa_selendi": {
+    "district_id": "9720",
+    "sehir": "MANİSA",
+    "ilce": "SELENDİ",
+    "file_name": "tr-manisa-selendi-2026.json"
+  },
+  "manisa_soma": {
+    "district_id": "9721",
+    "sehir": "MANİSA",
+    "ilce": "SOMA",
+    "file_name": "tr-manisa-soma-2026.json"
+  },
+  "manisa_turgutlu": {
+    "district_id": "9722",
+    "sehir": "MANİSA",
+    "ilce": "TURGUTLU",
+    "file_name": "tr-manisa-turgutlu-2026.json"
+  },
+  "mardin_dargecit": {
+    "district_id": "9723",
+    "sehir": "MARDİN",
+    "ilce": "DARGECİT",
+    "file_name": "tr-mardin-dargecit-2026.json"
+  },
+  "mardin_derik": {
+    "district_id": "9724",
+    "sehir": "MARDİN",
+    "ilce": "DERİK",
+    "file_name": "tr-mardin-derik-2026.json"
+  },
+  "mardin_kiziltepe": {
+    "district_id": "9725",
+    "sehir": "MARDİN",
+    "ilce": "KIZILTEPE",
+    "file_name": "tr-mardin-kiziltepe-2026.json"
+  },
+  "mardin_mardin": {
+    "district_id": "9726",
+    "sehir": "MARDİN",
+    "ilce": "MARDİN",
+    "file_name": "tr-mardin-mardin-2026.json"
+  },
+  "mardin_mazidagi": {
+    "district_id": "9727",
+    "sehir": "MARDİN",
+    "ilce": "MAZIDAĞI",
+    "file_name": "tr-mardin-mazidagi-2026.json"
+  },
+  "mardin_midyat": {
+    "district_id": "9728",
+    "sehir": "MARDİN",
+    "ilce": "MİDYAT",
+    "file_name": "tr-mardin-midyat-2026.json"
+  },
+  "mardin_nusaybin": {
+    "district_id": "9729",
+    "sehir": "MARDİN",
+    "ilce": "NUSAYBİN",
+    "file_name": "tr-mardin-nusaybin-2026.json"
+  },
+  "mardin_omerli": {
+    "district_id": "9730",
+    "sehir": "MARDİN",
+    "ilce": "ÖMERLİ",
+    "file_name": "tr-mardin-omerli-2026.json"
+  },
+  "mardin_savur": {
+    "district_id": "17901",
+    "sehir": "MARDİN",
+    "ilce": "SAVUR",
+    "file_name": "tr-mardin-savur-2026.json"
+  },
+  "mersin_anamur": {
+    "district_id": "9731",
+    "sehir": "MERSİN",
+    "ilce": "ANAMUR",
+    "file_name": "tr-mersin-anamur-2026.json"
+  },
+  "mersin_aydincik": {
+    "district_id": "9732",
+    "sehir": "MERSİN",
+    "ilce": "AYDINCIK",
+    "file_name": "tr-mersin-aydincik-2026.json"
+  },
+  "mersin_bozyazi": {
+    "district_id": "9733",
+    "sehir": "MERSİN",
+    "ilce": "BOZYAZI",
+    "file_name": "tr-mersin-bozyazi-2026.json"
+  },
+  "mersin_camliyayla": {
+    "district_id": "9734",
+    "sehir": "MERSİN",
+    "ilce": "ÇAMLIYAYLA",
+    "file_name": "tr-mersin-camliyayla-2026.json"
+  },
+  "mersin_erdemli": {
+    "district_id": "9735",
+    "sehir": "MERSİN",
+    "ilce": "ERDEMLİ",
+    "file_name": "tr-mersin-erdemli-2026.json"
+  },
+  "mersin_gulnar": {
+    "district_id": "9736",
+    "sehir": "MERSİN",
+    "ilce": "GÜLNAR",
+    "file_name": "tr-mersin-gulnar-2026.json"
+  },
+  "mersin_mersin": {
+    "district_id": "9737",
+    "sehir": "MERSİN",
+    "ilce": "MERSİN",
+    "file_name": "tr-mersin-mersin-2026.json"
+  },
+  "mersin_mut": {
+    "district_id": "9738",
+    "sehir": "MERSİN",
+    "ilce": "MUT",
+    "file_name": "tr-mersin-mut-2026.json"
+  },
+  "mersin_silifke": {
+    "district_id": "9739",
+    "sehir": "MERSİN",
+    "ilce": "SİLİFKE",
+    "file_name": "tr-mersin-silifke-2026.json"
+  },
+  "mersin_tarsus": {
+    "district_id": "9740",
+    "sehir": "MERSİN",
+    "ilce": "TARSUS",
+    "file_name": "tr-mersin-tarsus-2026.json"
+  },
+  "mugla_bodrum": {
+    "district_id": "9741",
+    "sehir": "MUĞLA",
+    "ilce": "BODRUM",
+    "file_name": "tr-mugla-bodrum-2026.json"
+  },
+  "mugla_dalaman": {
+    "district_id": "9742",
+    "sehir": "MUĞLA",
+    "ilce": "DALAMAN",
+    "file_name": "tr-mugla-dalaman-2026.json"
+  },
+  "mugla_datca": {
+    "district_id": "9743",
+    "sehir": "MUĞLA",
+    "ilce": "DATÇA",
+    "file_name": "tr-mugla-datca-2026.json"
+  },
+  "mugla_fethiye": {
+    "district_id": "9744",
+    "sehir": "MUĞLA",
+    "ilce": "FETHİYE",
+    "file_name": "tr-mugla-fethiye-2026.json"
+  },
+  "mugla_koycegiz": {
+    "district_id": "9745",
+    "sehir": "MUĞLA",
+    "ilce": "KÖYCEĞİZ",
+    "file_name": "tr-mugla-koycegiz-2026.json"
+  },
+  "mugla_marmaris": {
+    "district_id": "17883",
+    "sehir": "MUĞLA",
+    "ilce": "MARMARİS",
+    "file_name": "tr-mugla-marmaris-2026.json"
+  },
+  "mugla_milas": {
+    "district_id": "9746",
+    "sehir": "MUĞLA",
+    "ilce": "MİLAS",
+    "file_name": "tr-mugla-milas-2026.json"
+  },
+  "mugla_mugla": {
+    "district_id": "9747",
+    "sehir": "MUĞLA",
+    "ilce": "MUĞLA",
+    "file_name": "tr-mugla-mugla-2026.json"
+  },
+  "mugla_ortaca": {
+    "district_id": "9748",
+    "sehir": "MUĞLA",
+    "ilce": "ORTACA",
+    "file_name": "tr-mugla-ortaca-2026.json"
+  },
+  "mugla_seydikemer": {
+    "district_id": "17884",
+    "sehir": "MUĞLA",
+    "ilce": "SEYDİKEMER",
+    "file_name": "tr-mugla-seydikemer-2026.json"
+  },
+  "mugla_ula": {
+    "district_id": "9749",
+    "sehir": "MUĞLA",
+    "ilce": "ULA",
+    "file_name": "tr-mugla-ula-2026.json"
+  },
+  "mugla_yatagan": {
+    "district_id": "9750",
+    "sehir": "MUĞLA",
+    "ilce": "YATAĞAN",
+    "file_name": "tr-mugla-yatagan-2026.json"
+  },
+  "mus_bulanik": {
+    "district_id": "9751",
+    "sehir": "MUŞ",
+    "ilce": "BULANIK",
+    "file_name": "tr-mus-bulanik-2026.json"
+  },
+  "mus_haskoy": {
+    "district_id": "9752",
+    "sehir": "MUŞ",
+    "ilce": "HASKÖY",
+    "file_name": "tr-mus-haskoy-2026.json"
+  },
+  "mus_korkut": {
+    "district_id": "9753",
+    "sehir": "MUŞ",
+    "ilce": "KORKUT",
+    "file_name": "tr-mus-korkut-2026.json"
+  },
+  "mus_malazgirt": {
+    "district_id": "9754",
+    "sehir": "MUŞ",
+    "ilce": "MALAZGİRT",
+    "file_name": "tr-mus-malazgirt-2026.json"
+  },
+  "mus_mus": {
+    "district_id": "9755",
+    "sehir": "MUŞ",
+    "ilce": "MUŞ",
+    "file_name": "tr-mus-mus-2026.json"
+  },
+  "mus_varto": {
+    "district_id": "9756",
+    "sehir": "MUŞ",
+    "ilce": "VARTO",
+    "file_name": "tr-mus-varto-2026.json"
+  },
+  "nevsehir_acigol": {
+    "district_id": "9757",
+    "sehir": "NEVŞEHİR",
+    "ilce": "ACIGÖL",
+    "file_name": "tr-nevsehir-acigol-2026.json"
+  },
+  "nevsehir_avanos": {
+    "district_id": "17878",
+    "sehir": "NEVŞEHİR",
+    "ilce": "AVANOS",
+    "file_name": "tr-nevsehir-avanos-2026.json"
+  },
+  "nevsehir_hacibektas": {
+    "district_id": "9758",
+    "sehir": "NEVŞEHİR",
+    "ilce": "HACIBEKTAŞ",
+    "file_name": "tr-nevsehir-hacibektas-2026.json"
+  },
+  "nevsehir_kozakli": {
+    "district_id": "9759",
+    "sehir": "NEVŞEHİR",
+    "ilce": "KOZAKLI",
+    "file_name": "tr-nevsehir-kozakli-2026.json"
+  },
+  "nevsehir_nevsehir": {
+    "district_id": "9760",
+    "sehir": "NEVŞEHİR",
+    "ilce": "NEVŞEHİR",
+    "file_name": "tr-nevsehir-nevsehir-2026.json"
+  },
+  "nevsehir_urgup": {
+    "district_id": "9761",
+    "sehir": "NEVŞEHİR",
+    "ilce": "ÜRGÜP",
+    "file_name": "tr-nevsehir-urgup-2026.json"
+  },
+  "nigde_altunhisar": {
+    "district_id": "9762",
+    "sehir": "NİĞDE",
+    "ilce": "ALTUNHİSAR",
+    "file_name": "tr-nigde-altunhisar-2026.json"
+  },
+  "nigde_bor": {
+    "district_id": "9763",
+    "sehir": "NİĞDE",
+    "ilce": "BOR",
+    "file_name": "tr-nigde-bor-2026.json"
+  },
+  "nigde_camardi": {
+    "district_id": "9764",
+    "sehir": "NİĞDE",
+    "ilce": "ÇAMARDI",
+    "file_name": "tr-nigde-camardi-2026.json"
+  },
+  "nigde_ciftlik": {
+    "district_id": "9765",
+    "sehir": "NİĞDE",
+    "ilce": "ÇİFTLİK",
+    "file_name": "tr-nigde-ciftlik-2026.json"
+  },
+  "nigde_nigde": {
+    "district_id": "9766",
+    "sehir": "NİĞDE",
+    "ilce": "NİĞDE",
+    "file_name": "tr-nigde-nigde-2026.json"
+  },
+  "nigde_ulukisla": {
+    "district_id": "9767",
+    "sehir": "NİĞDE",
+    "ilce": "ULUKIŞLA",
+    "file_name": "tr-nigde-ulukisla-2026.json"
+  },
+  "ordu_akkus": {
+    "district_id": "9768",
+    "sehir": "ORDU",
+    "ilce": "AKKUŞ",
+    "file_name": "tr-ordu-akkus-2026.json"
+  },
+  "ordu_aybasti": {
+    "district_id": "9769",
+    "sehir": "ORDU",
+    "ilce": "AYBASTI",
+    "file_name": "tr-ordu-aybasti-2026.json"
+  },
+  "ordu_camas": {
+    "district_id": "9770",
+    "sehir": "ORDU",
+    "ilce": "ÇAMAŞ",
+    "file_name": "tr-ordu-camas-2026.json"
+  },
+  "ordu_catalpinar": {
+    "district_id": "9771",
+    "sehir": "ORDU",
+    "ilce": "ÇATALPINAR",
+    "file_name": "tr-ordu-catalpinar-2026.json"
+  },
+  "ordu_caybasi": {
+    "district_id": "9772",
+    "sehir": "ORDU",
+    "ilce": "ÇAYBAŞI",
+    "file_name": "tr-ordu-caybasi-2026.json"
+  },
+  "ordu_fatsa": {
+    "district_id": "9773",
+    "sehir": "ORDU",
+    "ilce": "FATSA",
+    "file_name": "tr-ordu-fatsa-2026.json"
+  },
+  "ordu_golkoy": {
+    "district_id": "9774",
+    "sehir": "ORDU",
+    "ilce": "GÖLKÖY",
+    "file_name": "tr-ordu-golkoy-2026.json"
+  },
+  "ordu_gulyali": {
+    "district_id": "9775",
+    "sehir": "ORDU",
+    "ilce": "GÜLYALI",
+    "file_name": "tr-ordu-gulyali-2026.json"
+  },
+  "ordu_gurgentepe": {
+    "district_id": "9776",
+    "sehir": "ORDU",
+    "ilce": "GÜRGENTEPE",
+    "file_name": "tr-ordu-gurgentepe-2026.json"
+  },
+  "ordu_ikizce": {
+    "district_id": "9777",
+    "sehir": "ORDU",
+    "ilce": "İKİZCE",
+    "file_name": "tr-ordu-ikizce-2026.json"
+  },
+  "ordu_kabatas": {
+    "district_id": "9778",
+    "sehir": "ORDU",
+    "ilce": "KABATAŞ",
+    "file_name": "tr-ordu-kabatas-2026.json"
+  },
+  "ordu_korgan": {
+    "district_id": "9779",
+    "sehir": "ORDU",
+    "ilce": "KORGAN",
+    "file_name": "tr-ordu-korgan-2026.json"
+  },
+  "ordu_kumru": {
+    "district_id": "9780",
+    "sehir": "ORDU",
+    "ilce": "KUMRU",
+    "file_name": "tr-ordu-kumru-2026.json"
+  },
+  "ordu_mesudiye": {
+    "district_id": "9781",
+    "sehir": "ORDU",
+    "ilce": "MESUDİYE",
+    "file_name": "tr-ordu-mesudiye-2026.json"
+  },
+  "ordu_ordu": {
+    "district_id": "9782",
+    "sehir": "ORDU",
+    "ilce": "ORDU",
+    "file_name": "tr-ordu-ordu-2026.json"
+  },
+  "ordu_unye": {
+    "district_id": "9783",
+    "sehir": "ORDU",
+    "ilce": "ÜNYE",
+    "file_name": "tr-ordu-unye-2026.json"
+  },
+  "osmaniye_bahce": {
+    "district_id": "9784",
+    "sehir": "OSMANİYE",
+    "ilce": "BAHÇE",
+    "file_name": "tr-osmaniye-bahce-2026.json"
+  },
+  "osmaniye_duzici": {
+    "district_id": "9785",
+    "sehir": "OSMANİYE",
+    "ilce": "DÜZİÇİ",
+    "file_name": "tr-osmaniye-duzici-2026.json"
+  },
+  "osmaniye_hasanbeyli": {
+    "district_id": "9786",
+    "sehir": "OSMANİYE",
+    "ilce": "HASANBEYLİ",
+    "file_name": "tr-osmaniye-hasanbeyli-2026.json"
+  },
+  "osmaniye_kadirli": {
+    "district_id": "9787",
+    "sehir": "OSMANİYE",
+    "ilce": "KADİRLİ",
+    "file_name": "tr-osmaniye-kadirli-2026.json"
+  },
+  "osmaniye_osmaniye": {
+    "district_id": "9788",
+    "sehir": "OSMANİYE",
+    "ilce": "OSMANİYE",
+    "file_name": "tr-osmaniye-osmaniye-2026.json"
+  },
+  "osmaniye_sumbas": {
+    "district_id": "9789",
+    "sehir": "OSMANİYE",
+    "ilce": "SUMBAS",
+    "file_name": "tr-osmaniye-sumbas-2026.json"
+  },
+  "osmaniye_toprakkale": {
+    "district_id": "9790",
+    "sehir": "OSMANİYE",
+    "ilce": "TOPRAKKALE",
+    "file_name": "tr-osmaniye-toprakkale-2026.json"
+  },
+  "rize_ardesen": {
+    "district_id": "9791",
+    "sehir": "RİZE",
+    "ilce": "ARDEŞEN",
+    "file_name": "tr-rize-ardesen-2026.json"
+  },
+  "rize_camlihemsin": {
+    "district_id": "9792",
+    "sehir": "RİZE",
+    "ilce": "ÇAMLIHEMŞİN",
+    "file_name": "tr-rize-camlihemsin-2026.json"
+  },
+  "rize_cayeli": {
+    "district_id": "9793",
+    "sehir": "RİZE",
+    "ilce": "ÇAYELİ",
+    "file_name": "tr-rize-cayeli-2026.json"
+  },
+  "rize_findikli": {
+    "district_id": "9794",
+    "sehir": "RİZE",
+    "ilce": "FINDIKLI",
+    "file_name": "tr-rize-findikli-2026.json"
+  },
+  "rize_hemsin": {
+    "district_id": "9795",
+    "sehir": "RİZE",
+    "ilce": "HEMŞİN",
+    "file_name": "tr-rize-hemsin-2026.json"
+  },
+  "rize_ikizdere": {
+    "district_id": "9796",
+    "sehir": "RİZE",
+    "ilce": "İKİZDERE",
+    "file_name": "tr-rize-ikizdere-2026.json"
+  },
+  "rize_iyidere": {
+    "district_id": "9797",
+    "sehir": "RİZE",
+    "ilce": "İYİDERE",
+    "file_name": "tr-rize-iyidere-2026.json"
+  },
+  "rize_pazar": {
+    "district_id": "9798",
+    "sehir": "RİZE",
+    "ilce": "PAZAR",
+    "file_name": "tr-rize-pazar-2026.json"
+  },
+  "rize_rize": {
+    "district_id": "9799",
+    "sehir": "RİZE",
+    "ilce": "RİZE",
+    "file_name": "tr-rize-rize-2026.json"
+  },
+  "sakarya_akyazi": {
+    "district_id": "9800",
+    "sehir": "SAKARYA",
+    "ilce": "AKYAZI",
+    "file_name": "tr-sakarya-akyazi-2026.json"
+  },
+  "sakarya_geyve": {
+    "district_id": "9801",
+    "sehir": "SAKARYA",
+    "ilce": "GEYVE",
+    "file_name": "tr-sakarya-geyve-2026.json"
+  },
+  "sakarya_hendek": {
+    "district_id": "9802",
+    "sehir": "SAKARYA",
+    "ilce": "HENDEK",
+    "file_name": "tr-sakarya-hendek-2026.json"
+  },
+  "sakarya_karasu": {
+    "district_id": "9803",
+    "sehir": "SAKARYA",
+    "ilce": "KARASU",
+    "file_name": "tr-sakarya-karasu-2026.json"
+  },
+  "sakarya_kaynarca": {
+    "district_id": "9804",
+    "sehir": "SAKARYA",
+    "ilce": "KAYNARCA",
+    "file_name": "tr-sakarya-kaynarca-2026.json"
+  },
+  "sakarya_kocaali": {
+    "district_id": "9805",
+    "sehir": "SAKARYA",
+    "ilce": "KOCAALİ",
+    "file_name": "tr-sakarya-kocaali-2026.json"
+  },
+  "sakarya_pamukova": {
+    "district_id": "9806",
+    "sehir": "SAKARYA",
+    "ilce": "PAMUKOVA",
+    "file_name": "tr-sakarya-pamukova-2026.json"
+  },
+  "sakarya_sakarya": {
+    "district_id": "9807",
+    "sehir": "SAKARYA",
+    "ilce": "SAKARYA",
+    "file_name": "tr-sakarya-sakarya-2026.json"
+  },
+  "sakarya_tarakli": {
+    "district_id": "9808",
+    "sehir": "SAKARYA",
+    "ilce": "TARAKLI",
+    "file_name": "tr-sakarya-tarakli-2026.json"
+  },
+  "samsun_19-mayis": {
+    "district_id": "9809",
+    "sehir": "SAMSUN",
+    "ilce": "19 MAYIS",
+    "file_name": "tr-samsun-19-mayis-2026.json"
+  },
+  "samsun_alacam": {
+    "district_id": "9810",
+    "sehir": "SAMSUN",
+    "ilce": "ALAÇAM",
+    "file_name": "tr-samsun-alacam-2026.json"
+  },
+  "samsun_asarcik": {
+    "district_id": "9811",
+    "sehir": "SAMSUN",
+    "ilce": "ASARCIK",
+    "file_name": "tr-samsun-asarcik-2026.json"
+  },
+  "samsun_atakum": {
+    "district_id": "17911",
+    "sehir": "SAMSUN",
+    "ilce": "ATAKUM",
+    "file_name": "tr-samsun-atakum-2026.json"
+  },
+  "samsun_ayvacik-s": {
+    "district_id": "9812",
+    "sehir": "SAMSUN",
+    "ilce": "AYVACIK (S)",
+    "file_name": "tr-samsun-ayvacik-s-2026.json"
+  },
+  "samsun_bafra": {
+    "district_id": "9813",
+    "sehir": "SAMSUN",
+    "ilce": "BAFRA",
+    "file_name": "tr-samsun-bafra-2026.json"
+  },
+  "samsun_carsamba": {
+    "district_id": "9814",
+    "sehir": "SAMSUN",
+    "ilce": "ÇARŞAMBA",
+    "file_name": "tr-samsun-carsamba-2026.json"
+  },
+  "samsun_havza": {
+    "district_id": "9815",
+    "sehir": "SAMSUN",
+    "ilce": "HAVZA",
+    "file_name": "tr-samsun-havza-2026.json"
+  },
+  "samsun_kavak": {
+    "district_id": "9816",
+    "sehir": "SAMSUN",
+    "ilce": "KAVAK",
+    "file_name": "tr-samsun-kavak-2026.json"
+  },
+  "samsun_ladik": {
+    "district_id": "9817",
+    "sehir": "SAMSUN",
+    "ilce": "LADİK",
+    "file_name": "tr-samsun-ladik-2026.json"
+  },
+  "samsun_salipazari": {
+    "district_id": "9818",
+    "sehir": "SAMSUN",
+    "ilce": "SALIPAZARI",
+    "file_name": "tr-samsun-salipazari-2026.json"
+  },
+  "samsun_samsun": {
+    "district_id": "9819",
+    "sehir": "SAMSUN",
+    "ilce": "SAMSUN",
+    "file_name": "tr-samsun-samsun-2026.json"
+  },
+  "samsun_tekkekoy": {
+    "district_id": "9820",
+    "sehir": "SAMSUN",
+    "ilce": "TEKKEKÖY",
+    "file_name": "tr-samsun-tekkekoy-2026.json"
+  },
+  "samsun_terme": {
+    "district_id": "9821",
+    "sehir": "SAMSUN",
+    "ilce": "TERME",
+    "file_name": "tr-samsun-terme-2026.json"
+  },
+  "samsun_vezirkopru": {
+    "district_id": "9822",
+    "sehir": "SAMSUN",
+    "ilce": "VEZİRKÖPRÜ",
+    "file_name": "tr-samsun-vezirkopru-2026.json"
+  },
+  "samsun_yakakent": {
+    "district_id": "9823",
+    "sehir": "SAMSUN",
+    "ilce": "YAKAKENT",
+    "file_name": "tr-samsun-yakakent-2026.json"
+  },
+  "sanliurfa_akcakale": {
+    "district_id": "9824",
+    "sehir": "ŞANLIURFA",
+    "ilce": "AKÇAKALE",
+    "file_name": "tr-sanliurfa-akcakale-2026.json"
+  },
+  "sanliurfa_birecik": {
+    "district_id": "9825",
+    "sehir": "ŞANLIURFA",
+    "ilce": "BİRECİK",
+    "file_name": "tr-sanliurfa-birecik-2026.json"
+  },
+  "sanliurfa_bozova": {
+    "district_id": "9826",
+    "sehir": "ŞANLIURFA",
+    "ilce": "BOZOVA",
+    "file_name": "tr-sanliurfa-bozova-2026.json"
+  },
+  "sanliurfa_ceylanpinar": {
+    "district_id": "9827",
+    "sehir": "ŞANLIURFA",
+    "ilce": "CEYLANPINAR",
+    "file_name": "tr-sanliurfa-ceylanpinar-2026.json"
+  },
+  "sanliurfa_halfeti": {
+    "district_id": "9828",
+    "sehir": "ŞANLIURFA",
+    "ilce": "HALFETİ",
+    "file_name": "tr-sanliurfa-halfeti-2026.json"
+  },
+  "sanliurfa_harran": {
+    "district_id": "9829",
+    "sehir": "ŞANLIURFA",
+    "ilce": "HARRAN",
+    "file_name": "tr-sanliurfa-harran-2026.json"
+  },
+  "sanliurfa_hilvan": {
+    "district_id": "9830",
+    "sehir": "ŞANLIURFA",
+    "ilce": "HİLVAN",
+    "file_name": "tr-sanliurfa-hilvan-2026.json"
+  },
+  "sanliurfa_sanliurfa": {
+    "district_id": "9831",
+    "sehir": "ŞANLIURFA",
+    "ilce": "ŞANLIURFA",
+    "file_name": "tr-sanliurfa-sanliurfa-2026.json"
+  },
+  "sanliurfa_siverek": {
+    "district_id": "9832",
+    "sehir": "ŞANLIURFA",
+    "ilce": "SİVEREK",
+    "file_name": "tr-sanliurfa-siverek-2026.json"
+  },
+  "sanliurfa_suruc": {
+    "district_id": "9833",
+    "sehir": "ŞANLIURFA",
+    "ilce": "SURUÇ",
+    "file_name": "tr-sanliurfa-suruc-2026.json"
+  },
+  "sanliurfa_viransehir": {
+    "district_id": "9834",
+    "sehir": "ŞANLIURFA",
+    "ilce": "VİRANŞEHİR",
+    "file_name": "tr-sanliurfa-viransehir-2026.json"
+  },
+  "siirt_baykan": {
+    "district_id": "9835",
+    "sehir": "SİİRT",
+    "ilce": "BAYKAN",
+    "file_name": "tr-siirt-baykan-2026.json"
+  },
+  "siirt_eruh": {
+    "district_id": "9836",
+    "sehir": "SİİRT",
+    "ilce": "ERUH",
+    "file_name": "tr-siirt-eruh-2026.json"
+  },
+  "siirt_kurtalan": {
+    "district_id": "9837",
+    "sehir": "SİİRT",
+    "ilce": "KURTALAN",
+    "file_name": "tr-siirt-kurtalan-2026.json"
+  },
+  "siirt_pervari": {
+    "district_id": "9838",
+    "sehir": "SİİRT",
+    "ilce": "PERVARİ",
+    "file_name": "tr-siirt-pervari-2026.json"
+  },
+  "siirt_siirt": {
+    "district_id": "9839",
+    "sehir": "SİİRT",
+    "ilce": "SİİRT",
+    "file_name": "tr-siirt-siirt-2026.json"
+  },
+  "siirt_sirvan": {
+    "district_id": "17888",
+    "sehir": "SİİRT",
+    "ilce": "ŞIRVAN",
+    "file_name": "tr-siirt-sirvan-2026.json"
+  },
+  "sinop_ayancik": {
+    "district_id": "9840",
+    "sehir": "SİNOP",
+    "ilce": "AYANCIK",
+    "file_name": "tr-sinop-ayancik-2026.json"
+  },
+  "sinop_boyabat": {
+    "district_id": "9841",
+    "sehir": "SİNOP",
+    "ilce": "BOYABAT",
+    "file_name": "tr-sinop-boyabat-2026.json"
+  },
+  "sinop_dikmen": {
+    "district_id": "9842",
+    "sehir": "SİNOP",
+    "ilce": "DİKMEN",
+    "file_name": "tr-sinop-dikmen-2026.json"
+  },
+  "sinop_duragan": {
+    "district_id": "9843",
+    "sehir": "SİNOP",
+    "ilce": "DURAĞAN",
+    "file_name": "tr-sinop-duragan-2026.json"
+  },
+  "sinop_erfelek": {
+    "district_id": "9844",
+    "sehir": "SİNOP",
+    "ilce": "ERFELEK",
+    "file_name": "tr-sinop-erfelek-2026.json"
+  },
+  "sinop_gerze": {
+    "district_id": "9845",
+    "sehir": "SİNOP",
+    "ilce": "GERZE",
+    "file_name": "tr-sinop-gerze-2026.json"
+  },
+  "sinop_sarayduzu": {
+    "district_id": "9846",
+    "sehir": "SİNOP",
+    "ilce": "SARAYDÜZÜ",
+    "file_name": "tr-sinop-sarayduzu-2026.json"
+  },
+  "sinop_sinop": {
+    "district_id": "9847",
+    "sehir": "SİNOP",
+    "ilce": "SİNOP",
+    "file_name": "tr-sinop-sinop-2026.json"
+  },
+  "sinop_turkeli": {
+    "district_id": "9848",
+    "sehir": "SİNOP",
+    "ilce": "TÜRKELİ",
+    "file_name": "tr-sinop-turkeli-2026.json"
+  },
+  "sirnak_beytussebap": {
+    "district_id": "9849",
+    "sehir": "ŞIRNAK",
+    "ilce": "BEYTÜŞŞEBAP",
+    "file_name": "tr-sirnak-beytussebap-2026.json"
+  },
+  "sirnak_cizre": {
+    "district_id": "9850",
+    "sehir": "ŞIRNAK",
+    "ilce": "CİZRE",
+    "file_name": "tr-sirnak-cizre-2026.json"
+  },
+  "sirnak_guclukonak": {
+    "district_id": "9851",
+    "sehir": "ŞIRNAK",
+    "ilce": "GÜÇLÜKONAK",
+    "file_name": "tr-sirnak-guclukonak-2026.json"
+  },
+  "sirnak_idil": {
+    "district_id": "9852",
+    "sehir": "ŞIRNAK",
+    "ilce": "İDİL",
+    "file_name": "tr-sirnak-idil-2026.json"
+  },
+  "sirnak_silopi": {
+    "district_id": "9853",
+    "sehir": "ŞIRNAK",
+    "ilce": "SİLOPİ",
+    "file_name": "tr-sirnak-silopi-2026.json"
+  },
+  "sirnak_sirnak": {
+    "district_id": "9854",
+    "sehir": "ŞIRNAK",
+    "ilce": "ŞIRNAK",
+    "file_name": "tr-sirnak-sirnak-2026.json"
+  },
+  "sirnak_uludere": {
+    "district_id": "9855",
+    "sehir": "ŞIRNAK",
+    "ilce": "ULUDERE",
+    "file_name": "tr-sirnak-uludere-2026.json"
+  },
+  "sivas_akincilar": {
+    "district_id": "9856",
+    "sehir": "SİVAS",
+    "ilce": "AKINCILAR",
+    "file_name": "tr-sivas-akincilar-2026.json"
+  },
+  "sivas_altinyaylas": {
+    "district_id": "9857",
+    "sehir": "SİVAS",
+    "ilce": "ALTINYAYLA(S)",
+    "file_name": "tr-sivas-altinyaylas-2026.json"
+  },
+  "sivas_divrigi": {
+    "district_id": "9858",
+    "sehir": "SİVAS",
+    "ilce": "DİVRİĞİ",
+    "file_name": "tr-sivas-divrigi-2026.json"
+  },
+  "sivas_dogansar": {
+    "district_id": "9859",
+    "sehir": "SİVAS",
+    "ilce": "DOĞANŞAR",
+    "file_name": "tr-sivas-dogansar-2026.json"
+  },
+  "sivas_gemerek": {
+    "district_id": "9860",
+    "sehir": "SİVAS",
+    "ilce": "GEMEREK",
+    "file_name": "tr-sivas-gemerek-2026.json"
+  },
+  "sivas_golova": {
+    "district_id": "9861",
+    "sehir": "SİVAS",
+    "ilce": "GÖLOVA",
+    "file_name": "tr-sivas-golova-2026.json"
+  },
+  "sivas_gurun": {
+    "district_id": "9862",
+    "sehir": "SİVAS",
+    "ilce": "GÜRÜN",
+    "file_name": "tr-sivas-gurun-2026.json"
+  },
+  "sivas_hafik": {
+    "district_id": "9863",
+    "sehir": "SİVAS",
+    "ilce": "HAFİK",
+    "file_name": "tr-sivas-hafik-2026.json"
+  },
+  "sivas_imranli": {
+    "district_id": "9864",
+    "sehir": "SİVAS",
+    "ilce": "İMRANLI",
+    "file_name": "tr-sivas-imranli-2026.json"
+  },
+  "sivas_kangal": {
+    "district_id": "9865",
+    "sehir": "SİVAS",
+    "ilce": "KANGAL",
+    "file_name": "tr-sivas-kangal-2026.json"
+  },
+  "sivas_koyulhisar": {
+    "district_id": "9866",
+    "sehir": "SİVAS",
+    "ilce": "KOYULHİSAR",
+    "file_name": "tr-sivas-koyulhisar-2026.json"
+  },
+  "sivas_sarkisla": {
+    "district_id": "9867",
+    "sehir": "SİVAS",
+    "ilce": "ŞARKIŞLA",
+    "file_name": "tr-sivas-sarkisla-2026.json"
+  },
+  "sivas_sivas": {
+    "district_id": "9868",
+    "sehir": "SİVAS",
+    "ilce": "SİVAS",
+    "file_name": "tr-sivas-sivas-2026.json"
+  },
+  "sivas_susehri": {
+    "district_id": "9869",
+    "sehir": "SİVAS",
+    "ilce": "SUŞEHRİ",
+    "file_name": "tr-sivas-susehri-2026.json"
+  },
+  "sivas_ulas": {
+    "district_id": "17920",
+    "sehir": "SİVAS",
+    "ilce": "ULAŞ",
+    "file_name": "tr-sivas-ulas-2026.json"
+  },
+  "sivas_yildizeli": {
+    "district_id": "9870",
+    "sehir": "SİVAS",
+    "ilce": "YILDIZELİ",
+    "file_name": "tr-sivas-yildizeli-2026.json"
+  },
+  "sivas_zara": {
+    "district_id": "9871",
+    "sehir": "SİVAS",
+    "ilce": "ZARA",
+    "file_name": "tr-sivas-zara-2026.json"
+  },
+  "tekirdag_cerkezkoy": {
+    "district_id": "9872",
+    "sehir": "TEKİRDAĞ",
+    "ilce": "ÇERKEZKÖY",
+    "file_name": "tr-tekirdag-cerkezkoy-2026.json"
+  },
+  "tekirdag_corlu": {
+    "district_id": "9873",
+    "sehir": "TEKİRDAĞ",
+    "ilce": "ÇORLU",
+    "file_name": "tr-tekirdag-corlu-2026.json"
+  },
+  "tekirdag_ergene": {
+    "district_id": "17904",
+    "sehir": "TEKİRDAĞ",
+    "ilce": "ERGENE",
+    "file_name": "tr-tekirdag-ergene-2026.json"
+  },
+  "tekirdag_hayrabolu": {
+    "district_id": "9874",
+    "sehir": "TEKİRDAĞ",
+    "ilce": "HAYRABOLU",
+    "file_name": "tr-tekirdag-hayrabolu-2026.json"
+  },
+  "tekirdag_kapakli": {
+    "district_id": "17905",
+    "sehir": "TEKİRDAĞ",
+    "ilce": "KAPAKLI",
+    "file_name": "tr-tekirdag-kapakli-2026.json"
+  },
+  "tekirdag_mereglisi": {
+    "district_id": "9875",
+    "sehir": "TEKİRDAĞ",
+    "ilce": "M.EREĞLİSİ",
+    "file_name": "tr-tekirdag-mereglisi-2026.json"
+  },
+  "tekirdag_malkara": {
+    "district_id": "9876",
+    "sehir": "TEKİRDAĞ",
+    "ilce": "MALKARA",
+    "file_name": "tr-tekirdag-malkara-2026.json"
+  },
+  "tekirdag_saray": {
+    "district_id": "9877",
+    "sehir": "TEKİRDAĞ",
+    "ilce": "SARAY",
+    "file_name": "tr-tekirdag-saray-2026.json"
+  },
+  "tekirdag_sarkoy": {
+    "district_id": "9878",
+    "sehir": "TEKİRDAĞ",
+    "ilce": "ŞARKÖY",
+    "file_name": "tr-tekirdag-sarkoy-2026.json"
+  },
+  "tekirdag_tekirdag": {
+    "district_id": "9879",
+    "sehir": "TEKİRDAĞ",
+    "ilce": "TEKİRDAĞ",
+    "file_name": "tr-tekirdag-tekirdag-2026.json"
+  },
+  "tokat_almus": {
+    "district_id": "9880",
+    "sehir": "TOKAT",
+    "ilce": "ALMUS",
+    "file_name": "tr-tokat-almus-2026.json"
+  },
+  "tokat_artova": {
+    "district_id": "9881",
+    "sehir": "TOKAT",
+    "ilce": "ARTOVA",
+    "file_name": "tr-tokat-artova-2026.json"
+  },
+  "tokat_basciftlik": {
+    "district_id": "9882",
+    "sehir": "TOKAT",
+    "ilce": "BAŞÇİFTLİK",
+    "file_name": "tr-tokat-basciftlik-2026.json"
+  },
+  "tokat_erbaa": {
+    "district_id": "17910",
+    "sehir": "TOKAT",
+    "ilce": "ERBAA",
+    "file_name": "tr-tokat-erbaa-2026.json"
+  },
+  "tokat_niksar": {
+    "district_id": "9883",
+    "sehir": "TOKAT",
+    "ilce": "NİKSAR",
+    "file_name": "tr-tokat-niksar-2026.json"
+  },
+  "tokat_pazar-t": {
+    "district_id": "9884",
+    "sehir": "TOKAT",
+    "ilce": "PAZAR (T)",
+    "file_name": "tr-tokat-pazar-t-2026.json"
+  },
+  "tokat_resadiye": {
+    "district_id": "9885",
+    "sehir": "TOKAT",
+    "ilce": "REŞADİYE",
+    "file_name": "tr-tokat-resadiye-2026.json"
+  },
+  "tokat_sulusaray": {
+    "district_id": "9886",
+    "sehir": "TOKAT",
+    "ilce": "SULUSARAY",
+    "file_name": "tr-tokat-sulusaray-2026.json"
+  },
+  "tokat_tokat": {
+    "district_id": "9887",
+    "sehir": "TOKAT",
+    "ilce": "TOKAT",
+    "file_name": "tr-tokat-tokat-2026.json"
+  },
+  "tokat_turhal": {
+    "district_id": "9888",
+    "sehir": "TOKAT",
+    "ilce": "TURHAL",
+    "file_name": "tr-tokat-turhal-2026.json"
+  },
+  "tokat_yesilyurt": {
+    "district_id": "9889",
+    "sehir": "TOKAT",
+    "ilce": "YEŞİLYURT",
+    "file_name": "tr-tokat-yesilyurt-2026.json"
+  },
+  "tokat_zile": {
+    "district_id": "9890",
+    "sehir": "TOKAT",
+    "ilce": "ZİLE",
+    "file_name": "tr-tokat-zile-2026.json"
+  },
+  "trabzon_akcaabat": {
+    "district_id": "9891",
+    "sehir": "TRABZON",
+    "ilce": "AKÇAABAT",
+    "file_name": "tr-trabzon-akcaabat-2026.json"
+  },
+  "trabzon_arakli": {
+    "district_id": "9892",
+    "sehir": "TRABZON",
+    "ilce": "ARAKLI",
+    "file_name": "tr-trabzon-arakli-2026.json"
+  },
+  "trabzon_arsin": {
+    "district_id": "9893",
+    "sehir": "TRABZON",
+    "ilce": "ARSİN",
+    "file_name": "tr-trabzon-arsin-2026.json"
+  },
+  "trabzon_besikduzu": {
+    "district_id": "9894",
+    "sehir": "TRABZON",
+    "ilce": "BEŞİKDÜZÜ",
+    "file_name": "tr-trabzon-besikduzu-2026.json"
+  },
+  "trabzon_carsibasi": {
+    "district_id": "9895",
+    "sehir": "TRABZON",
+    "ilce": "ÇARŞIBAŞI",
+    "file_name": "tr-trabzon-carsibasi-2026.json"
+  },
+  "trabzon_caykara": {
+    "district_id": "9896",
+    "sehir": "TRABZON",
+    "ilce": "ÇAYKARA",
+    "file_name": "tr-trabzon-caykara-2026.json"
+  },
+  "trabzon_dernekpazari": {
+    "district_id": "9897",
+    "sehir": "TRABZON",
+    "ilce": "DERNEKPAZARI",
+    "file_name": "tr-trabzon-dernekpazari-2026.json"
+  },
+  "trabzon_duzkoy": {
+    "district_id": "9898",
+    "sehir": "TRABZON",
+    "ilce": "DÜZKÖY",
+    "file_name": "tr-trabzon-duzkoy-2026.json"
+  },
+  "trabzon_hayrat": {
+    "district_id": "9899",
+    "sehir": "TRABZON",
+    "ilce": "HAYRAT",
+    "file_name": "tr-trabzon-hayrat-2026.json"
+  },
+  "trabzon_koprubasi-t": {
+    "district_id": "9900",
+    "sehir": "TRABZON",
+    "ilce": "KÖPRÜBAŞI (T)",
+    "file_name": "tr-trabzon-koprubasi-t-2026.json"
+  },
+  "trabzon_of": {
+    "district_id": "9901",
+    "sehir": "TRABZON",
+    "ilce": "OF",
+    "file_name": "tr-trabzon-of-2026.json"
+  },
+  "trabzon_salpazari": {
+    "district_id": "9902",
+    "sehir": "TRABZON",
+    "ilce": "ŞALPAZARI",
+    "file_name": "tr-trabzon-salpazari-2026.json"
+  },
+  "trabzon_surmene": {
+    "district_id": "9903",
+    "sehir": "TRABZON",
+    "ilce": "SÜRMENE",
+    "file_name": "tr-trabzon-surmene-2026.json"
+  },
+  "trabzon_tonya": {
+    "district_id": "9904",
+    "sehir": "TRABZON",
+    "ilce": "TONYA",
+    "file_name": "tr-trabzon-tonya-2026.json"
+  },
+  "trabzon_trabzon": {
+    "district_id": "9905",
+    "sehir": "TRABZON",
+    "ilce": "TRABZON",
+    "file_name": "tr-trabzon-trabzon-2026.json"
+  },
+  "trabzon_vakfikebir": {
+    "district_id": "9906",
+    "sehir": "TRABZON",
+    "ilce": "VAKFIKEBİR",
+    "file_name": "tr-trabzon-vakfikebir-2026.json"
+  },
+  "trabzon_yomra": {
+    "district_id": "9907",
+    "sehir": "TRABZON",
+    "ilce": "YOMRA",
+    "file_name": "tr-trabzon-yomra-2026.json"
+  },
+  "tunceli_cemisgezek": {
+    "district_id": "9908",
+    "sehir": "TUNCELİ",
+    "ilce": "ÇEMİŞGEZEK",
+    "file_name": "tr-tunceli-cemisgezek-2026.json"
+  },
+  "tunceli_hozat": {
+    "district_id": "9909",
+    "sehir": "TUNCELİ",
+    "ilce": "HOZAT",
+    "file_name": "tr-tunceli-hozat-2026.json"
+  },
+  "tunceli_nazimiye": {
+    "district_id": "9910",
+    "sehir": "TUNCELİ",
+    "ilce": "NAZİMİYE",
+    "file_name": "tr-tunceli-nazimiye-2026.json"
+  },
+  "tunceli_ovacik": {
+    "district_id": "9911",
+    "sehir": "TUNCELİ",
+    "ilce": "OVACIK",
+    "file_name": "tr-tunceli-ovacik-2026.json"
+  },
+  "tunceli_pertek": {
+    "district_id": "9912",
+    "sehir": "TUNCELİ",
+    "ilce": "PERTEK",
+    "file_name": "tr-tunceli-pertek-2026.json"
+  },
+  "tunceli_pulumur": {
+    "district_id": "9913",
+    "sehir": "TUNCELİ",
+    "ilce": "PÜLÜMÜR",
+    "file_name": "tr-tunceli-pulumur-2026.json"
+  },
+  "tunceli_tunceli": {
+    "district_id": "9914",
+    "sehir": "TUNCELİ",
+    "ilce": "TUNCELİ",
+    "file_name": "tr-tunceli-tunceli-2026.json"
+  },
+  "usak_banaz": {
+    "district_id": "9915",
+    "sehir": "UŞAK",
+    "ilce": "BANAZ",
+    "file_name": "tr-usak-banaz-2026.json"
+  },
+  "usak_esme": {
+    "district_id": "9916",
+    "sehir": "UŞAK",
+    "ilce": "ESME",
+    "file_name": "tr-usak-esme-2026.json"
+  },
+  "usak_karahalli": {
+    "district_id": "9917",
+    "sehir": "UŞAK",
+    "ilce": "KARAHALLI",
+    "file_name": "tr-usak-karahalli-2026.json"
+  },
+  "usak_sivasli": {
+    "district_id": "9918",
+    "sehir": "UŞAK",
+    "ilce": "SİVASLI",
+    "file_name": "tr-usak-sivasli-2026.json"
+  },
+  "usak_ulubey": {
+    "district_id": "17909",
+    "sehir": "UŞAK",
+    "ilce": "ULUBEY",
+    "file_name": "tr-usak-ulubey-2026.json"
+  },
+  "usak_usak": {
+    "district_id": "9919",
+    "sehir": "UŞAK",
+    "ilce": "UŞAK",
+    "file_name": "tr-usak-usak-2026.json"
+  },
+  "van_bahcesaray": {
+    "district_id": "9920",
+    "sehir": "VAN",
+    "ilce": "BAHÇESARAY",
+    "file_name": "tr-van-bahcesaray-2026.json"
+  },
+  "van_baskale": {
+    "district_id": "9921",
+    "sehir": "VAN",
+    "ilce": "BAŞKALE",
+    "file_name": "tr-van-baskale-2026.json"
+  },
+  "van_caldiran": {
+    "district_id": "9922",
+    "sehir": "VAN",
+    "ilce": "ÇALDIRAN",
+    "file_name": "tr-van-caldiran-2026.json"
+  },
+  "van_catak": {
+    "district_id": "9923",
+    "sehir": "VAN",
+    "ilce": "ÇATAK",
+    "file_name": "tr-van-catak-2026.json"
+  },
+  "van_edremit-v": {
+    "district_id": "9924",
+    "sehir": "VAN",
+    "ilce": "EDREMİT (V)",
+    "file_name": "tr-van-edremit-v-2026.json"
+  },
+  "van_ercis": {
+    "district_id": "9925",
+    "sehir": "VAN",
+    "ilce": "ERCİŞ",
+    "file_name": "tr-van-ercis-2026.json"
+  },
+  "van_gevas": {
+    "district_id": "9926",
+    "sehir": "VAN",
+    "ilce": "GEVAŞ",
+    "file_name": "tr-van-gevas-2026.json"
+  },
+  "van_gurpinar": {
+    "district_id": "17912",
+    "sehir": "VAN",
+    "ilce": "GÜRPINAR",
+    "file_name": "tr-van-gurpinar-2026.json"
+  },
+  "van_muradiye": {
+    "district_id": "9927",
+    "sehir": "VAN",
+    "ilce": "MURADİYE",
+    "file_name": "tr-van-muradiye-2026.json"
+  },
+  "van_ozalp": {
+    "district_id": "9928",
+    "sehir": "VAN",
+    "ilce": "ÖZALP",
+    "file_name": "tr-van-ozalp-2026.json"
+  },
+  "van_saray-v": {
+    "district_id": "9929",
+    "sehir": "VAN",
+    "ilce": "SARAY (V)",
+    "file_name": "tr-van-saray-v-2026.json"
+  },
+  "van_van": {
+    "district_id": "9930",
+    "sehir": "VAN",
+    "ilce": "VAN",
+    "file_name": "tr-van-van-2026.json"
+  },
+  "yalova_altinova": {
+    "district_id": "9931",
+    "sehir": "YALOVA",
+    "ilce": "ALTINOVA",
+    "file_name": "tr-yalova-altinova-2026.json"
+  },
+  "yalova_armutlu": {
+    "district_id": "9932",
+    "sehir": "YALOVA",
+    "ilce": "ARMUTLU",
+    "file_name": "tr-yalova-armutlu-2026.json"
+  },
+  "yalova_cinarcik": {
+    "district_id": "9933",
+    "sehir": "YALOVA",
+    "ilce": "ÇINARCIK",
+    "file_name": "tr-yalova-cinarcik-2026.json"
+  },
+  "yalova_termal": {
+    "district_id": "9934",
+    "sehir": "YALOVA",
+    "ilce": "TERMAL",
+    "file_name": "tr-yalova-termal-2026.json"
+  },
+  "yalova_yalova": {
+    "district_id": "9935",
+    "sehir": "YALOVA",
+    "ilce": "YALOVA",
+    "file_name": "tr-yalova-yalova-2026.json"
+  },
+  "yozgat_akdagmadeni": {
+    "district_id": "9936",
+    "sehir": "YOZGAT",
+    "ilce": "AKDAĞMADENİ",
+    "file_name": "tr-yozgat-akdagmadeni-2026.json"
+  },
+  "yozgat_aydincik-y": {
+    "district_id": "9937",
+    "sehir": "YOZGAT",
+    "ilce": "AYDINCIK (Y)",
+    "file_name": "tr-yozgat-aydincik-y-2026.json"
+  },
+  "yozgat_bogazliyan": {
+    "district_id": "9938",
+    "sehir": "YOZGAT",
+    "ilce": "BOĞAZLIYAN",
+    "file_name": "tr-yozgat-bogazliyan-2026.json"
+  },
+  "yozgat_candir": {
+    "district_id": "9939",
+    "sehir": "YOZGAT",
+    "ilce": "ÇANDIR",
+    "file_name": "tr-yozgat-candir-2026.json"
+  },
+  "yozgat_cayiralan": {
+    "district_id": "9940",
+    "sehir": "YOZGAT",
+    "ilce": "ÇAYIRALAN",
+    "file_name": "tr-yozgat-cayiralan-2026.json"
+  },
+  "yozgat_cekerek": {
+    "district_id": "9941",
+    "sehir": "YOZGAT",
+    "ilce": "ÇEKEREK",
+    "file_name": "tr-yozgat-cekerek-2026.json"
+  },
+  "yozgat_kadisehri": {
+    "district_id": "9942",
+    "sehir": "YOZGAT",
+    "ilce": "KADIŞEHRİ",
+    "file_name": "tr-yozgat-kadisehri-2026.json"
+  },
+  "yozgat_saraykent": {
+    "district_id": "9943",
+    "sehir": "YOZGAT",
+    "ilce": "SARAYKENT",
+    "file_name": "tr-yozgat-saraykent-2026.json"
+  },
+  "yozgat_sarikaya": {
+    "district_id": "9944",
+    "sehir": "YOZGAT",
+    "ilce": "SARIKAYA",
+    "file_name": "tr-yozgat-sarikaya-2026.json"
+  },
+  "yozgat_sefaatli": {
+    "district_id": "17879",
+    "sehir": "YOZGAT",
+    "ilce": "ŞEFAATLİ",
+    "file_name": "tr-yozgat-sefaatli-2026.json"
+  },
+  "yozgat_sorgun": {
+    "district_id": "9946",
+    "sehir": "YOZGAT",
+    "ilce": "SORGUN",
+    "file_name": "tr-yozgat-sorgun-2026.json"
+  },
+  "yozgat_yenifakili": {
+    "district_id": "9947",
+    "sehir": "YOZGAT",
+    "ilce": "YENİFAKILI",
+    "file_name": "tr-yozgat-yenifakili-2026.json"
+  },
+  "yozgat_yerkoy": {
+    "district_id": "9948",
+    "sehir": "YOZGAT",
+    "ilce": "YERKÖY",
+    "file_name": "tr-yozgat-yerkoy-2026.json"
+  },
+  "yozgat_yozgat": {
+    "district_id": "9949",
+    "sehir": "YOZGAT",
+    "ilce": "YOZGAT",
+    "file_name": "tr-yozgat-yozgat-2026.json"
+  },
+  "zonguldak_alapli": {
+    "district_id": "9950",
+    "sehir": "ZONGULDAK",
+    "ilce": "ALAPLI",
+    "file_name": "tr-zonguldak-alapli-2026.json"
+  },
+  "zonguldak_caycuma": {
+    "district_id": "9951",
+    "sehir": "ZONGULDAK",
+    "ilce": "ÇAYCUMA",
+    "file_name": "tr-zonguldak-caycuma-2026.json"
+  },
+  "zonguldak_devrek": {
+    "district_id": "9952",
+    "sehir": "ZONGULDAK",
+    "ilce": "DEVREK",
+    "file_name": "tr-zonguldak-devrek-2026.json"
+  },
+  "zonguldak_gokcebey": {
+    "district_id": "9953",
+    "sehir": "ZONGULDAK",
+    "ilce": "GÖKÇEBEY",
+    "file_name": "tr-zonguldak-gokcebey-2026.json"
+  },
+  "zonguldak_karadeniz-eregli": {
+    "district_id": "9954",
+    "sehir": "ZONGULDAK",
+    "ilce": "KARADENİZ EREĞLİ",
+    "file_name": "tr-zonguldak-karadeniz-eregli-2026.json"
+  },
+  "zonguldak_zonguldak": {
+    "district_id": "9955",
+    "sehir": "ZONGULDAK",
+    "ilce": "ZONGULDAK",
+    "file_name": "tr-zonguldak-zonguldak-2026.json"
+  }
+}
